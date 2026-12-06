@@ -1,0 +1,11351 @@
+{
+ "generated": "2026-12-06 17:51:48",
+ "runtime_s": 243.6,
+ "notes": {
+  "static": "po vyčerpání kandidátů pevné pořadí static_len z A, vzor se ignoruje",
+  "pattern": "po vyčerpání kandidátů slova z A se shodnými odkrytými pozicemi (chyby a „token jinde“ ignorovány), tip nejčastějšího nezkoušeného tokenu; když není, static_len z A",
+  "loss": "prohra při limitu N = počet chyb >= N"
+ },
+ "foreign": [
+  {
+   "overall": {
+    "n": 31032,
+    "mean": 13.5261,
+    "median": 13.0,
+    "max": 38,
+    "loss_rate": {
+     "7": 0.783385,
+     "8": 0.747325,
+     "9": 0.706658,
+     "11": 0.612529,
+     "12": 0.57112
+    }
+   },
+   "known_in_A": {
+    "n": 4371,
+    "mean": 2.4644,
+    "median": 2,
+    "max": 14,
+    "loss_rate": {
+     "7": 0.049417,
+     "8": 0.026539,
+     "9": 0.014871,
+     "11": 0.004118,
+     "12": 0.002288
+    }
+   },
+   "unknown_in_A": {
+    "n": 26661,
+    "mean": 15.3397,
+    "median": 15,
+    "max": 38,
+    "loss_rate": {
+     "7": 0.903717,
+     "8": 0.865496,
+     "9": 0.820074,
+     "11": 0.712276,
+     "12": 0.664379
+    }
+   },
+   "by_length": {
+    "2": {
+     "n": 9,
+     "mean": 2.2222,
+     "median": 2,
+     "max": 9,
+     "loss_rate": {
+      "7": 0.111111,
+      "8": 0.111111,
+      "9": 0.111111,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 8,
+      "mean": 1.375,
+      "median": 1.5,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1,
+      "mean": 9.0,
+      "median": 9,
+      "max": 9,
+      "loss_rate": {
+       "7": 1.0,
+       "8": 1.0,
+       "9": 1.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "switched_to_static": 1
+    },
+    "3": {
+     "n": 350,
+     "mean": 11.6886,
+     "median": 8.0,
+     "max": 36,
+     "loss_rate": {
+      "7": 0.6,
+      "8": 0.531429,
+      "9": 0.474286,
+      "11": 0.38,
+      "12": 0.354286
+     },
+     "known_in_A": {
+      "n": 203,
+      "mean": 5.6502,
+      "median": 5,
+      "max": 14,
+      "loss_rate": {
+       "7": 0.374384,
+       "8": 0.280788,
+       "9": 0.192118,
+       "11": 0.073892,
+       "12": 0.044335
+      }
+     },
+     "unknown_in_A": {
+      "n": 147,
+      "mean": 20.0272,
+      "median": 19,
+      "max": 36,
+      "loss_rate": {
+       "7": 0.911565,
+       "8": 0.877551,
+       "9": 0.863946,
+       "11": 0.802721,
+       "12": 0.782313
+      }
+     },
+     "switched_to_static": 145
+    },
+    "4": {
+     "n": 1180,
+     "mean": 11.6322,
+     "median": 8.0,
+     "max": 38,
+     "loss_rate": {
+      "7": 0.573729,
+      "8": 0.530508,
+      "9": 0.494915,
+      "11": 0.434746,
+      "12": 0.409322
+     },
+     "known_in_A": {
+      "n": 539,
+      "mean": 4.1651,
+      "median": 4,
+      "max": 12,
+      "loss_rate": {
+       "7": 0.150278,
+       "8": 0.079777,
+       "9": 0.037106,
+       "11": 0.005566,
+       "12": 0.001855
+      }
+     },
+     "unknown_in_A": {
+      "n": 641,
+      "mean": 17.9111,
+      "median": 18,
+      "max": 38,
+      "loss_rate": {
+       "7": 0.929797,
+       "8": 0.909516,
+       "9": 0.879875,
+       "11": 0.795632,
+       "12": 0.75195
+      }
+     },
+     "switched_to_static": 640
+    },
+    "5": {
+     "n": 2680,
+     "mean": 12.441,
+     "median": 11.0,
+     "max": 36,
+     "loss_rate": {
+      "7": 0.625746,
+      "8": 0.591791,
+      "9": 0.567537,
+      "11": 0.508955,
+      "12": 0.483955
+     },
+     "known_in_A": {
+      "n": 902,
+      "mean": 3.2716,
+      "median": 3.0,
+      "max": 10,
+      "loss_rate": {
+       "7": 0.050998,
+       "8": 0.015521,
+       "9": 0.006652,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1778,
+      "mean": 17.0928,
+      "median": 16.0,
+      "max": 36,
+      "loss_rate": {
+       "7": 0.917323,
+       "8": 0.884139,
+       "9": 0.852081,
+       "11": 0.767154,
+       "12": 0.729471
+      }
+     },
+     "switched_to_static": 1775
+    },
+    "6": {
+     "n": 3629,
+     "mean": 12.6421,
+     "median": 12,
+     "max": 36,
+     "loss_rate": {
+      "7": 0.682833,
+      "8": 0.655001,
+      "9": 0.622761,
+      "11": 0.548085,
+      "12": 0.511711
+     },
+     "known_in_A": {
+      "n": 871,
+      "mean": 2.4018,
+      "median": 2,
+      "max": 8,
+      "loss_rate": {
+       "7": 0.014925,
+       "8": 0.002296,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 2758,
+      "mean": 15.876,
+      "median": 15.0,
+      "max": 36,
+      "loss_rate": {
+       "7": 0.893764,
+       "8": 0.861131,
+       "9": 0.819434,
+       "11": 0.721175,
+       "12": 0.673314
+      }
+     },
+     "switched_to_static": 2756
+    },
+    "7": {
+     "n": 4604,
+     "mean": 13.6088,
+     "median": 14.0,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.758036,
+      "8": 0.735665,
+      "9": 0.705691,
+      "11": 0.624457,
+      "12": 0.585795
+     },
+     "known_in_A": {
+      "n": 766,
+      "mean": 1.7219,
+      "median": 2.0,
+      "max": 6,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 3838,
+      "mean": 15.9812,
+      "median": 16.0,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.909328,
+       "8": 0.882491,
+       "9": 0.846535,
+       "11": 0.749088,
+       "12": 0.70271
+      }
+     },
+     "switched_to_static": 3837
+    },
+    "8": {
+     "n": 4858,
+     "mean": 14.0541,
+     "median": 14.0,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.813092,
+      "8": 0.778921,
+      "9": 0.740428,
+      "11": 0.648621,
+      "12": 0.611569
+     },
+     "known_in_A": {
+      "n": 506,
+      "mean": 1.2648,
+      "median": 1.0,
+      "max": 5,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 4352,
+      "mean": 15.5411,
+      "median": 15.0,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.907629,
+       "8": 0.869485,
+       "9": 0.826517,
+       "11": 0.724035,
+       "12": 0.682675
+      }
+     },
+     "switched_to_static": 4352
+    },
+    "9": {
+     "n": 4289,
+     "mean": 14.1059,
+     "median": 14,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.847284,
+      "8": 0.800886,
+      "9": 0.748193,
+      "11": 0.659827,
+      "12": 0.622056
+     },
+     "known_in_A": {
+      "n": 299,
+      "mean": 0.8027,
+      "median": 1,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 3990,
+      "mean": 15.1028,
+      "median": 15.0,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.910777,
+       "8": 0.860902,
+       "9": 0.804261,
+       "11": 0.709273,
+       "12": 0.668672
+      }
+     },
+     "switched_to_static": 3990
+    },
+    "10": {
+     "n": 3312,
+     "mean": 13.7896,
+     "median": 14.0,
+     "max": 33,
+     "loss_rate": {
+      "7": 0.855676,
+      "8": 0.803442,
+      "9": 0.748792,
+      "11": 0.648249,
+      "12": 0.605676
+     },
+     "known_in_A": {
+      "n": 166,
+      "mean": 0.6084,
+      "median": 0.0,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 3146,
+      "mean": 14.4851,
+      "median": 15.0,
+      "max": 33,
+      "loss_rate": {
+       "7": 0.900826,
+       "8": 0.845836,
+       "9": 0.788303,
+       "11": 0.682454,
+       "12": 0.637635
+      }
+     },
+     "switched_to_static": 3146
+    },
+    "11": {
+     "n": 2462,
+     "mean": 13.7855,
+     "median": 13.0,
+     "max": 33,
+     "loss_rate": {
+      "7": 0.843217,
+      "8": 0.798944,
+      "9": 0.747766,
+      "11": 0.618603,
+      "12": 0.554021
+     },
+     "known_in_A": {
+      "n": 63,
+      "mean": 0.3333,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 2399,
+      "mean": 14.1388,
+      "median": 13,
+      "max": 33,
+      "loss_rate": {
+       "7": 0.865361,
+       "8": 0.819925,
+       "9": 0.767403,
+       "11": 0.634848,
+       "12": 0.56857
+      }
+     },
+     "switched_to_static": 2399
+    },
+    "12": {
+     "n": 1626,
+     "mean": 13.778,
+     "median": 12.0,
+     "max": 33,
+     "loss_rate": {
+      "7": 0.882534,
+      "8": 0.857934,
+      "9": 0.816113,
+      "11": 0.658672,
+      "12": 0.576261
+     },
+     "known_in_A": {
+      "n": 30,
+      "mean": 0.1,
+      "median": 0.0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1596,
+      "mean": 14.0351,
+      "median": 12.0,
+      "max": 33,
+      "loss_rate": {
+       "7": 0.899123,
+       "8": 0.87406,
+       "9": 0.831454,
+       "11": 0.671053,
+       "12": 0.587093
+      }
+     },
+     "switched_to_static": 1596
+    },
+    "13": {
+     "n": 1036,
+     "mean": 14.0782,
+     "median": 14.0,
+     "max": 34,
+     "loss_rate": {
+      "7": 0.896718,
+      "8": 0.866795,
+      "9": 0.818533,
+      "11": 0.65251,
+      "12": 0.610039
+     },
+     "known_in_A": {
+      "n": 11,
+      "mean": 0.1818,
+      "median": 0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1025,
+      "mean": 14.2273,
+      "median": 14,
+      "max": 34,
+      "loss_rate": {
+       "7": 0.906341,
+       "8": 0.876098,
+       "9": 0.827317,
+       "11": 0.659512,
+       "12": 0.616585
+      }
+     },
+     "switched_to_static": 1025
+    },
+    "14": {
+     "n": 643,
+     "mean": 14.4619,
+     "median": 16,
+     "max": 32,
+     "loss_rate": {
+      "7": 0.881804,
+      "8": 0.833593,
+      "9": 0.777605,
+      "11": 0.684292,
+      "12": 0.664075
+     },
+     "known_in_A": {
+      "n": 6,
+      "mean": 0.0,
+      "median": 0.0,
+      "max": 0,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 637,
+      "mean": 14.5981,
+      "median": 16,
+      "max": 32,
+      "loss_rate": {
+       "7": 0.89011,
+       "8": 0.841444,
+       "9": 0.784929,
+       "11": 0.690738,
+       "12": 0.67033
+      }
+     },
+     "switched_to_static": 637
+    },
+    "15": {
+     "n": 354,
+     "mean": 15.1356,
+     "median": 13.5,
+     "max": 32,
+     "loss_rate": {
+      "7": 0.99435,
+      "8": 0.99435,
+      "9": 0.977401,
+      "11": 0.836158,
+      "12": 0.734463
+     },
+     "known_in_A": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0,
+      "max": 0,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 353,
+      "mean": 15.1785,
+      "median": 14,
+      "max": 32,
+      "loss_rate": {
+       "7": 0.997167,
+       "8": 0.997167,
+       "9": 0.98017,
+       "11": 0.838527,
+       "12": 0.736544
+      }
+     },
+     "switched_to_static": 353
+    }
+   },
+   "hardest": [
+    {
+     "word": "watt",
+     "errors": 38,
+     "in_A": false
+    },
+    {
+     "word": "swap",
+     "errors": 37,
+     "in_A": false
+    },
+    {
+     "word": "whig",
+     "errors": 37,
+     "in_A": false
+    },
+    {
+     "word": "kůr",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "quasar",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "růž",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "squat",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "squatt",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "tůň",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "čeleď",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "aquapark",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "aquavit",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "ceďák",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "drť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "hať",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "huť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "kalkulóza",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "kapraď",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "lať",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "loďák",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "luďák",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "mrť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "měďák",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "nať",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "niť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "plť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "průprava",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "sněť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "stať",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "suť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "ďolík",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "ďubka",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "ťien",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "žďárák",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "akarinóza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "alkalóza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "antibióza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "antrakóza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "asbestóza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "azbestóza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "bačkůrka",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "báň",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "chromozóm",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "fanfarón",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "fuzarióza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "galaktóza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "garderóba",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "habaďůra",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "háďátko",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "kandidóza",
+     "errors": 34,
+     "in_A": false
+    }
+   ],
+   "hardest_unknown": [
+    {
+     "word": "watt",
+     "errors": 38
+    },
+    {
+     "word": "swap",
+     "errors": 37
+    },
+    {
+     "word": "whig",
+     "errors": 37
+    },
+    {
+     "word": "kůr",
+     "errors": 36
+    },
+    {
+     "word": "quasar",
+     "errors": 36
+    },
+    {
+     "word": "růž",
+     "errors": 36
+    },
+    {
+     "word": "squat",
+     "errors": 36
+    },
+    {
+     "word": "squatt",
+     "errors": 36
+    },
+    {
+     "word": "tůň",
+     "errors": 36
+    },
+    {
+     "word": "čeleď",
+     "errors": 36
+    },
+    {
+     "word": "aquapark",
+     "errors": 35
+    },
+    {
+     "word": "aquavit",
+     "errors": 35
+    },
+    {
+     "word": "ceďák",
+     "errors": 35
+    },
+    {
+     "word": "drť",
+     "errors": 35
+    },
+    {
+     "word": "hať",
+     "errors": 35
+    },
+    {
+     "word": "huť",
+     "errors": 35
+    },
+    {
+     "word": "kalkulóza",
+     "errors": 35
+    },
+    {
+     "word": "kapraď",
+     "errors": 35
+    },
+    {
+     "word": "lať",
+     "errors": 35
+    },
+    {
+     "word": "loďák",
+     "errors": 35
+    },
+    {
+     "word": "luďák",
+     "errors": 35
+    },
+    {
+     "word": "mrť",
+     "errors": 35
+    },
+    {
+     "word": "měďák",
+     "errors": 35
+    },
+    {
+     "word": "nať",
+     "errors": 35
+    },
+    {
+     "word": "niť",
+     "errors": 35
+    },
+    {
+     "word": "plť",
+     "errors": 35
+    },
+    {
+     "word": "průprava",
+     "errors": 35
+    },
+    {
+     "word": "sněť",
+     "errors": 35
+    },
+    {
+     "word": "stať",
+     "errors": 35
+    },
+    {
+     "word": "suť",
+     "errors": 35
+    },
+    {
+     "word": "ďolík",
+     "errors": 35
+    },
+    {
+     "word": "ďubka",
+     "errors": 35
+    },
+    {
+     "word": "ťien",
+     "errors": 35
+    },
+    {
+     "word": "žďárák",
+     "errors": 35
+    },
+    {
+     "word": "akarinóza",
+     "errors": 34
+    },
+    {
+     "word": "alkalóza",
+     "errors": 34
+    },
+    {
+     "word": "antibióza",
+     "errors": 34
+    },
+    {
+     "word": "antrakóza",
+     "errors": 34
+    },
+    {
+     "word": "asbestóza",
+     "errors": 34
+    },
+    {
+     "word": "azbestóza",
+     "errors": 34
+    },
+    {
+     "word": "bačkůrka",
+     "errors": 34
+    },
+    {
+     "word": "báň",
+     "errors": 34
+    },
+    {
+     "word": "chromozóm",
+     "errors": 34
+    },
+    {
+     "word": "fanfarón",
+     "errors": 34
+    },
+    {
+     "word": "fuzarióza",
+     "errors": 34
+    },
+    {
+     "word": "galaktóza",
+     "errors": 34
+    },
+    {
+     "word": "garderóba",
+     "errors": 34
+    },
+    {
+     "word": "habaďůra",
+     "errors": 34
+    },
+    {
+     "word": "háďátko",
+     "errors": 34
+    },
+    {
+     "word": "kandidóza",
+     "errors": 34
+    }
+   ],
+   "A": "common_hunspell",
+   "B": "hunspell_nouns",
+   "rules": "diakritika=separate,ch=two",
+   "fallback": "static",
+   "runtime_s": 0.67
+  },
+  {
+   "overall": {
+    "n": 31032,
+    "mean": 13.4096,
+    "median": 13.0,
+    "max": 38,
+    "loss_rate": {
+     "7": 0.783095,
+     "8": 0.74536,
+     "9": 0.703081,
+     "11": 0.606148,
+     "12": 0.562065
+    }
+   },
+   "known_in_A": {
+    "n": 4371,
+    "mean": 2.4644,
+    "median": 2,
+    "max": 14,
+    "loss_rate": {
+     "7": 0.049417,
+     "8": 0.026539,
+     "9": 0.014871,
+     "11": 0.004118,
+     "12": 0.002288
+    }
+   },
+   "unknown_in_A": {
+    "n": 26661,
+    "mean": 15.204,
+    "median": 15,
+    "max": 38,
+    "loss_rate": {
+     "7": 0.903379,
+     "8": 0.863208,
+     "9": 0.815911,
+     "11": 0.70485,
+     "12": 0.653839
+    }
+   },
+   "by_length": {
+    "2": {
+     "n": 9,
+     "mean": 2.2222,
+     "median": 2,
+     "max": 9,
+     "loss_rate": {
+      "7": 0.111111,
+      "8": 0.111111,
+      "9": 0.111111,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 8,
+      "mean": 1.375,
+      "median": 1.5,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1,
+      "mean": 9.0,
+      "median": 9,
+      "max": 9,
+      "loss_rate": {
+       "7": 1.0,
+       "8": 1.0,
+       "9": 1.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "switched_to_static": 1
+    },
+    "3": {
+     "n": 350,
+     "mean": 11.6257,
+     "median": 8.0,
+     "max": 36,
+     "loss_rate": {
+      "7": 0.597143,
+      "8": 0.528571,
+      "9": 0.468571,
+      "11": 0.38,
+      "12": 0.348571
+     },
+     "known_in_A": {
+      "n": 203,
+      "mean": 5.6502,
+      "median": 5,
+      "max": 14,
+      "loss_rate": {
+       "7": 0.374384,
+       "8": 0.280788,
+       "9": 0.192118,
+       "11": 0.073892,
+       "12": 0.044335
+      }
+     },
+     "unknown_in_A": {
+      "n": 147,
+      "mean": 19.8776,
+      "median": 19,
+      "max": 36,
+      "loss_rate": {
+       "7": 0.904762,
+       "8": 0.870748,
+       "9": 0.85034,
+       "11": 0.802721,
+       "12": 0.768707
+      }
+     },
+     "switched_to_static": 145
+    },
+    "4": {
+     "n": 1180,
+     "mean": 11.4203,
+     "median": 8.0,
+     "max": 38,
+     "loss_rate": {
+      "7": 0.571186,
+      "8": 0.523729,
+      "9": 0.49322,
+      "11": 0.426271,
+      "12": 0.40339
+     },
+     "known_in_A": {
+      "n": 539,
+      "mean": 4.1651,
+      "median": 4,
+      "max": 12,
+      "loss_rate": {
+       "7": 0.150278,
+       "8": 0.079777,
+       "9": 0.037106,
+       "11": 0.005566,
+       "12": 0.001855
+      }
+     },
+     "unknown_in_A": {
+      "n": 641,
+      "mean": 17.5211,
+      "median": 17,
+      "max": 38,
+      "loss_rate": {
+       "7": 0.925117,
+       "8": 0.897036,
+       "9": 0.876755,
+       "11": 0.780031,
+       "12": 0.74103
+      }
+     },
+     "switched_to_static": 640
+    },
+    "5": {
+     "n": 2680,
+     "mean": 12.2466,
+     "median": 11.0,
+     "max": 36,
+     "loss_rate": {
+      "7": 0.628358,
+      "8": 0.591418,
+      "9": 0.562313,
+      "11": 0.504104,
+      "12": 0.475373
+     },
+     "known_in_A": {
+      "n": 902,
+      "mean": 3.2716,
+      "median": 3.0,
+      "max": 10,
+      "loss_rate": {
+       "7": 0.050998,
+       "8": 0.015521,
+       "9": 0.006652,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1778,
+      "mean": 16.7998,
+      "median": 16.0,
+      "max": 36,
+      "loss_rate": {
+       "7": 0.92126,
+       "8": 0.883577,
+       "9": 0.844207,
+       "11": 0.759843,
+       "12": 0.716535
+      }
+     },
+     "switched_to_static": 1775
+    },
+    "6": {
+     "n": 3629,
+     "mean": 12.5409,
+     "median": 12,
+     "max": 36,
+     "loss_rate": {
+      "7": 0.692477,
+      "8": 0.65941,
+      "9": 0.624414,
+      "11": 0.545605,
+      "12": 0.505649
+     },
+     "known_in_A": {
+      "n": 871,
+      "mean": 2.4018,
+      "median": 2,
+      "max": 8,
+      "loss_rate": {
+       "7": 0.014925,
+       "8": 0.002296,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 2758,
+      "mean": 15.7429,
+      "median": 15.0,
+      "max": 36,
+      "loss_rate": {
+       "7": 0.906454,
+       "8": 0.866933,
+       "9": 0.82161,
+       "11": 0.717912,
+       "12": 0.665337
+      }
+     },
+     "switched_to_static": 2756
+    },
+    "7": {
+     "n": 4604,
+     "mean": 13.4288,
+     "median": 14.0,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.756082,
+      "8": 0.728063,
+      "9": 0.698957,
+      "11": 0.618593,
+      "12": 0.576672
+     },
+     "known_in_A": {
+      "n": 766,
+      "mean": 1.7219,
+      "median": 2.0,
+      "max": 6,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 3838,
+      "mean": 15.7652,
+      "median": 15.0,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.906983,
+       "8": 0.873372,
+       "9": 0.838458,
+       "11": 0.742053,
+       "12": 0.691767
+      }
+     },
+     "switched_to_static": 3837
+    },
+    "8": {
+     "n": 4858,
+     "mean": 13.9074,
+     "median": 14.0,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.813092,
+      "8": 0.773569,
+      "9": 0.733841,
+      "11": 0.636064,
+      "12": 0.595307
+     },
+     "known_in_A": {
+      "n": 506,
+      "mean": 1.2648,
+      "median": 1.0,
+      "max": 5,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 4352,
+      "mean": 15.3773,
+      "median": 15.0,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.907629,
+       "8": 0.863511,
+       "9": 0.819164,
+       "11": 0.710018,
+       "12": 0.664522
+      }
+     },
+     "switched_to_static": 4352
+    },
+    "9": {
+     "n": 4289,
+     "mean": 13.9744,
+     "median": 14,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.842621,
+      "8": 0.801819,
+      "9": 0.744463,
+      "11": 0.647237,
+      "12": 0.60457
+     },
+     "known_in_A": {
+      "n": 299,
+      "mean": 0.8027,
+      "median": 1,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 3990,
+      "mean": 14.9614,
+      "median": 15.0,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.905764,
+       "8": 0.861905,
+       "9": 0.800251,
+       "11": 0.695739,
+       "12": 0.649875
+      }
+     },
+     "switched_to_static": 3990
+    },
+    "10": {
+     "n": 3312,
+     "mean": 13.7092,
+     "median": 14.0,
+     "max": 33,
+     "loss_rate": {
+      "7": 0.849034,
+      "8": 0.799819,
+      "9": 0.745169,
+      "11": 0.643116,
+      "12": 0.597222
+     },
+     "known_in_A": {
+      "n": 166,
+      "mean": 0.6084,
+      "median": 0.0,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 3146,
+      "mean": 14.4005,
+      "median": 15.0,
+      "max": 33,
+      "loss_rate": {
+       "7": 0.893833,
+       "8": 0.842022,
+       "9": 0.784488,
+       "11": 0.67705,
+       "12": 0.628735
+      }
+     },
+     "switched_to_static": 3146
+    },
+    "11": {
+     "n": 2462,
+     "mean": 13.7571,
+     "median": 13.0,
+     "max": 33,
+     "loss_rate": {
+      "7": 0.845654,
+      "8": 0.79935,
+      "9": 0.746141,
+      "11": 0.616166,
+      "12": 0.55199
+     },
+     "known_in_A": {
+      "n": 63,
+      "mean": 0.3333,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 2399,
+      "mean": 14.1096,
+      "median": 13,
+      "max": 33,
+      "loss_rate": {
+       "7": 0.867862,
+       "8": 0.820342,
+       "9": 0.765736,
+       "11": 0.632347,
+       "12": 0.566486
+      }
+     },
+     "switched_to_static": 2399
+    },
+    "12": {
+     "n": 1626,
+     "mean": 13.7768,
+     "median": 12.0,
+     "max": 33,
+     "loss_rate": {
+      "7": 0.883149,
+      "8": 0.858549,
+      "9": 0.814883,
+      "11": 0.658057,
+      "12": 0.577491
+     },
+     "known_in_A": {
+      "n": 30,
+      "mean": 0.1,
+      "median": 0.0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1596,
+      "mean": 14.0338,
+      "median": 12.0,
+      "max": 33,
+      "loss_rate": {
+       "7": 0.899749,
+       "8": 0.874687,
+       "9": 0.830201,
+       "11": 0.670426,
+       "12": 0.588346
+      }
+     },
+     "switched_to_static": 1596
+    },
+    "13": {
+     "n": 1036,
+     "mean": 14.0676,
+     "median": 14.0,
+     "max": 34,
+     "loss_rate": {
+      "7": 0.894788,
+      "8": 0.86583,
+      "9": 0.815637,
+      "11": 0.65251,
+      "12": 0.610039
+     },
+     "known_in_A": {
+      "n": 11,
+      "mean": 0.1818,
+      "median": 0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1025,
+      "mean": 14.2166,
+      "median": 14,
+      "max": 34,
+      "loss_rate": {
+       "7": 0.90439,
+       "8": 0.875122,
+       "9": 0.82439,
+       "11": 0.659512,
+       "12": 0.616585
+      }
+     },
+     "switched_to_static": 1025
+    },
+    "14": {
+     "n": 643,
+     "mean": 14.4603,
+     "median": 16,
+     "max": 32,
+     "loss_rate": {
+      "7": 0.880249,
+      "8": 0.835148,
+      "9": 0.77916,
+      "11": 0.684292,
+      "12": 0.664075
+     },
+     "known_in_A": {
+      "n": 6,
+      "mean": 0.0,
+      "median": 0.0,
+      "max": 0,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 637,
+      "mean": 14.5965,
+      "median": 16,
+      "max": 32,
+      "loss_rate": {
+       "7": 0.88854,
+       "8": 0.843014,
+       "9": 0.786499,
+       "11": 0.690738,
+       "12": 0.67033
+      }
+     },
+     "switched_to_static": 637
+    },
+    "15": {
+     "n": 354,
+     "mean": 15.1356,
+     "median": 13.5,
+     "max": 32,
+     "loss_rate": {
+      "7": 0.99435,
+      "8": 0.99435,
+      "9": 0.977401,
+      "11": 0.836158,
+      "12": 0.734463
+     },
+     "known_in_A": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0,
+      "max": 0,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 353,
+      "mean": 15.1785,
+      "median": 14,
+      "max": 32,
+      "loss_rate": {
+       "7": 0.997167,
+       "8": 0.997167,
+       "9": 0.98017,
+       "11": 0.838527,
+       "12": 0.736544
+      }
+     },
+     "switched_to_static": 353
+    }
+   },
+   "hardest": [
+    {
+     "word": "watt",
+     "errors": 38,
+     "in_A": false
+    },
+    {
+     "word": "swap",
+     "errors": 37,
+     "in_A": false
+    },
+    {
+     "word": "whig",
+     "errors": 37,
+     "in_A": false
+    },
+    {
+     "word": "kůr",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "quasar",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "růž",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "squat",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "squatt",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "tůň",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "čeleď",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "aquapark",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "aquavit",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "ceďák",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "drť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "hať",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "huť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "kalkulóza",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "kapraď",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "lať",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "loďák",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "luďák",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "mrť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "měďák",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "nať",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "niť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "plť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "průprava",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "sněť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "stať",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "suť",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "ďolík",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "ďubka",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "ťien",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "žďárák",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "akarinóza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "alkalóza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "antibióza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "antrakóza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "asbestóza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "azbestóza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "bačkůrka",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "báň",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "chromozóm",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "fanfarón",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "fuzarióza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "galaktóza",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "garderóba",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "habaďůra",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "háďátko",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "kandidóza",
+     "errors": 34,
+     "in_A": false
+    }
+   ],
+   "hardest_unknown": [
+    {
+     "word": "watt",
+     "errors": 38
+    },
+    {
+     "word": "swap",
+     "errors": 37
+    },
+    {
+     "word": "whig",
+     "errors": 37
+    },
+    {
+     "word": "kůr",
+     "errors": 36
+    },
+    {
+     "word": "quasar",
+     "errors": 36
+    },
+    {
+     "word": "růž",
+     "errors": 36
+    },
+    {
+     "word": "squat",
+     "errors": 36
+    },
+    {
+     "word": "squatt",
+     "errors": 36
+    },
+    {
+     "word": "tůň",
+     "errors": 36
+    },
+    {
+     "word": "čeleď",
+     "errors": 36
+    },
+    {
+     "word": "aquapark",
+     "errors": 35
+    },
+    {
+     "word": "aquavit",
+     "errors": 35
+    },
+    {
+     "word": "ceďák",
+     "errors": 35
+    },
+    {
+     "word": "drť",
+     "errors": 35
+    },
+    {
+     "word": "hať",
+     "errors": 35
+    },
+    {
+     "word": "huť",
+     "errors": 35
+    },
+    {
+     "word": "kalkulóza",
+     "errors": 35
+    },
+    {
+     "word": "kapraď",
+     "errors": 35
+    },
+    {
+     "word": "lať",
+     "errors": 35
+    },
+    {
+     "word": "loďák",
+     "errors": 35
+    },
+    {
+     "word": "luďák",
+     "errors": 35
+    },
+    {
+     "word": "mrť",
+     "errors": 35
+    },
+    {
+     "word": "měďák",
+     "errors": 35
+    },
+    {
+     "word": "nať",
+     "errors": 35
+    },
+    {
+     "word": "niť",
+     "errors": 35
+    },
+    {
+     "word": "plť",
+     "errors": 35
+    },
+    {
+     "word": "průprava",
+     "errors": 35
+    },
+    {
+     "word": "sněť",
+     "errors": 35
+    },
+    {
+     "word": "stať",
+     "errors": 35
+    },
+    {
+     "word": "suť",
+     "errors": 35
+    },
+    {
+     "word": "ďolík",
+     "errors": 35
+    },
+    {
+     "word": "ďubka",
+     "errors": 35
+    },
+    {
+     "word": "ťien",
+     "errors": 35
+    },
+    {
+     "word": "žďárák",
+     "errors": 35
+    },
+    {
+     "word": "akarinóza",
+     "errors": 34
+    },
+    {
+     "word": "alkalóza",
+     "errors": 34
+    },
+    {
+     "word": "antibióza",
+     "errors": 34
+    },
+    {
+     "word": "antrakóza",
+     "errors": 34
+    },
+    {
+     "word": "asbestóza",
+     "errors": 34
+    },
+    {
+     "word": "azbestóza",
+     "errors": 34
+    },
+    {
+     "word": "bačkůrka",
+     "errors": 34
+    },
+    {
+     "word": "báň",
+     "errors": 34
+    },
+    {
+     "word": "chromozóm",
+     "errors": 34
+    },
+    {
+     "word": "fanfarón",
+     "errors": 34
+    },
+    {
+     "word": "fuzarióza",
+     "errors": 34
+    },
+    {
+     "word": "galaktóza",
+     "errors": 34
+    },
+    {
+     "word": "garderóba",
+     "errors": 34
+    },
+    {
+     "word": "habaďůra",
+     "errors": 34
+    },
+    {
+     "word": "háďátko",
+     "errors": 34
+    },
+    {
+     "word": "kandidóza",
+     "errors": 34
+    }
+   ],
+   "A": "common_hunspell",
+   "B": "hunspell_nouns",
+   "rules": "diakritika=separate,ch=two",
+   "fallback": "pattern",
+   "runtime_s": 67.23
+  },
+  {
+   "overall": {
+    "n": 4371,
+    "mean": 3.2455,
+    "median": 3,
+    "max": 17,
+    "loss_rate": {
+     "7": 0.0938,
+     "8": 0.056966,
+     "9": 0.032716,
+     "11": 0.010066,
+     "12": 0.004804
+    }
+   },
+   "known_in_A": {
+    "n": 4371,
+    "mean": 3.2455,
+    "median": 3,
+    "max": 17,
+    "loss_rate": {
+     "7": 0.0938,
+     "8": 0.056966,
+     "9": 0.032716,
+     "11": 0.010066,
+     "12": 0.004804
+    }
+   },
+   "unknown_in_A": {
+    "n": 0
+   },
+   "by_length": {
+    "2": {
+     "n": 8,
+     "mean": 1.75,
+     "median": 1.5,
+     "max": 4,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 8,
+      "mean": 1.75,
+      "median": 1.5,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "3": {
+     "n": 203,
+     "mean": 6.2808,
+     "median": 6,
+     "max": 17,
+     "loss_rate": {
+      "7": 0.453202,
+      "8": 0.339901,
+      "9": 0.231527,
+      "11": 0.108374,
+      "12": 0.059113
+     },
+     "known_in_A": {
+      "n": 203,
+      "mean": 6.2808,
+      "median": 6,
+      "max": 17,
+      "loss_rate": {
+       "7": 0.453202,
+       "8": 0.339901,
+       "9": 0.231527,
+       "11": 0.108374,
+       "12": 0.059113
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "4": {
+     "n": 539,
+     "mean": 5.0278,
+     "median": 5,
+     "max": 14,
+     "loss_rate": {
+      "7": 0.270872,
+      "8": 0.174397,
+      "9": 0.096475,
+      "11": 0.027829,
+      "12": 0.011132
+     },
+     "known_in_A": {
+      "n": 539,
+      "mean": 5.0278,
+      "median": 5,
+      "max": 14,
+      "loss_rate": {
+       "7": 0.270872,
+       "8": 0.174397,
+       "9": 0.096475,
+       "11": 0.027829,
+       "12": 0.011132
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "5": {
+     "n": 902,
+     "mean": 4.2461,
+     "median": 4.0,
+     "max": 13,
+     "loss_rate": {
+      "7": 0.13969,
+      "8": 0.078714,
+      "9": 0.045455,
+      "11": 0.007761,
+      "12": 0.003326
+     },
+     "known_in_A": {
+      "n": 902,
+      "mean": 4.2461,
+      "median": 4.0,
+      "max": 13,
+      "loss_rate": {
+       "7": 0.13969,
+       "8": 0.078714,
+       "9": 0.045455,
+       "11": 0.007761,
+       "12": 0.003326
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "6": {
+     "n": 871,
+     "mean": 3.1952,
+     "median": 3,
+     "max": 10,
+     "loss_rate": {
+      "7": 0.039036,
+      "8": 0.011481,
+      "9": 0.003444,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 871,
+      "mean": 3.1952,
+      "median": 3,
+      "max": 10,
+      "loss_rate": {
+       "7": 0.039036,
+       "8": 0.011481,
+       "9": 0.003444,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "7": {
+     "n": 766,
+     "mean": 2.5352,
+     "median": 2.0,
+     "max": 8,
+     "loss_rate": {
+      "7": 0.013055,
+      "8": 0.006527,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 766,
+      "mean": 2.5352,
+      "median": 2.0,
+      "max": 8,
+      "loss_rate": {
+       "7": 0.013055,
+       "8": 0.006527,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "8": {
+     "n": 506,
+     "mean": 2.0059,
+     "median": 2.0,
+     "max": 7,
+     "loss_rate": {
+      "7": 0.003953,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 506,
+      "mean": 2.0059,
+      "median": 2.0,
+      "max": 7,
+      "loss_rate": {
+       "7": 0.003953,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "9": {
+     "n": 299,
+     "mean": 1.2843,
+     "median": 1,
+     "max": 5,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 299,
+      "mean": 1.2843,
+      "median": 1,
+      "max": 5,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "10": {
+     "n": 166,
+     "mean": 1.0,
+     "median": 1.0,
+     "max": 4,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 166,
+      "mean": 1.0,
+      "median": 1.0,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "11": {
+     "n": 63,
+     "mean": 0.6984,
+     "median": 1,
+     "max": 3,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 63,
+      "mean": 0.6984,
+      "median": 1,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "12": {
+     "n": 30,
+     "mean": 0.5667,
+     "median": 1.0,
+     "max": 1,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 30,
+      "mean": 0.5667,
+      "median": 1.0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "13": {
+     "n": 11,
+     "mean": 0.3636,
+     "median": 0,
+     "max": 2,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 11,
+      "mean": 0.3636,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "14": {
+     "n": 6,
+     "mean": 0.1667,
+     "median": 0.0,
+     "max": 1,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 6,
+      "mean": 0.1667,
+      "median": 0.0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "15": {
+     "n": 1,
+     "mean": 1.0,
+     "median": 1,
+     "max": 1,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 1,
+      "mean": 1.0,
+      "median": 1,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    }
+   },
+   "hardest": [
+    {
+     "word": "věž",
+     "errors": 17,
+     "in_A": true
+    },
+    {
+     "word": "řiť",
+     "errors": 16,
+     "in_A": true
+    },
+    {
+     "word": "jóga",
+     "errors": 14,
+     "in_A": true
+    },
+    {
+     "word": "zvěř",
+     "errors": 14,
+     "in_A": true
+    },
+    {
+     "word": "zář",
+     "errors": 14,
+     "in_A": true
+    },
+    {
+     "word": "fix",
+     "errors": 13,
+     "in_A": true
+    },
+    {
+     "word": "micka",
+     "errors": 13,
+     "in_A": true
+    },
+    {
+     "word": "vaz",
+     "errors": 13,
+     "in_A": true
+    },
+    {
+     "word": "záď",
+     "errors": 13,
+     "in_A": true
+    },
+    {
+     "word": "číča",
+     "errors": 13,
+     "in_A": true
+    },
+    {
+     "word": "šváb",
+     "errors": 13,
+     "in_A": true
+    },
+    {
+     "word": "box",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "džíny",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "fax",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "gen",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "moč",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "mříž",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "rýže",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "tuňák",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "tón",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "šéf",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "běh",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "fet",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "hon",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "jih",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "mix",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "mop",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "myška",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "péče",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "píča",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "příď",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "tým",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "zpěv",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "zub",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "zvyk",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "úsměv",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "ústa",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "úvěr",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "šála",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "šíp",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "šířka",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "šťáva",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "žánr",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "žár",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "bob",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "bon",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "bába",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "břímě",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "džíp",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "fúze",
+     "errors": 10,
+     "in_A": true
+    }
+   ],
+   "hardest_unknown": [],
+   "A": "hunspell_nouns",
+   "B": "common_hunspell",
+   "rules": "diakritika=separate,ch=two",
+   "fallback": "static",
+   "runtime_s": 0.71
+  },
+  {
+   "overall": {
+    "n": 4371,
+    "mean": 3.2455,
+    "median": 3,
+    "max": 17,
+    "loss_rate": {
+     "7": 0.0938,
+     "8": 0.056966,
+     "9": 0.032716,
+     "11": 0.010066,
+     "12": 0.004804
+    }
+   },
+   "known_in_A": {
+    "n": 4371,
+    "mean": 3.2455,
+    "median": 3,
+    "max": 17,
+    "loss_rate": {
+     "7": 0.0938,
+     "8": 0.056966,
+     "9": 0.032716,
+     "11": 0.010066,
+     "12": 0.004804
+    }
+   },
+   "unknown_in_A": {
+    "n": 0
+   },
+   "by_length": {
+    "2": {
+     "n": 8,
+     "mean": 1.75,
+     "median": 1.5,
+     "max": 4,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 8,
+      "mean": 1.75,
+      "median": 1.5,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "3": {
+     "n": 203,
+     "mean": 6.2808,
+     "median": 6,
+     "max": 17,
+     "loss_rate": {
+      "7": 0.453202,
+      "8": 0.339901,
+      "9": 0.231527,
+      "11": 0.108374,
+      "12": 0.059113
+     },
+     "known_in_A": {
+      "n": 203,
+      "mean": 6.2808,
+      "median": 6,
+      "max": 17,
+      "loss_rate": {
+       "7": 0.453202,
+       "8": 0.339901,
+       "9": 0.231527,
+       "11": 0.108374,
+       "12": 0.059113
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "4": {
+     "n": 539,
+     "mean": 5.0278,
+     "median": 5,
+     "max": 14,
+     "loss_rate": {
+      "7": 0.270872,
+      "8": 0.174397,
+      "9": 0.096475,
+      "11": 0.027829,
+      "12": 0.011132
+     },
+     "known_in_A": {
+      "n": 539,
+      "mean": 5.0278,
+      "median": 5,
+      "max": 14,
+      "loss_rate": {
+       "7": 0.270872,
+       "8": 0.174397,
+       "9": 0.096475,
+       "11": 0.027829,
+       "12": 0.011132
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "5": {
+     "n": 902,
+     "mean": 4.2461,
+     "median": 4.0,
+     "max": 13,
+     "loss_rate": {
+      "7": 0.13969,
+      "8": 0.078714,
+      "9": 0.045455,
+      "11": 0.007761,
+      "12": 0.003326
+     },
+     "known_in_A": {
+      "n": 902,
+      "mean": 4.2461,
+      "median": 4.0,
+      "max": 13,
+      "loss_rate": {
+       "7": 0.13969,
+       "8": 0.078714,
+       "9": 0.045455,
+       "11": 0.007761,
+       "12": 0.003326
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "6": {
+     "n": 871,
+     "mean": 3.1952,
+     "median": 3,
+     "max": 10,
+     "loss_rate": {
+      "7": 0.039036,
+      "8": 0.011481,
+      "9": 0.003444,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 871,
+      "mean": 3.1952,
+      "median": 3,
+      "max": 10,
+      "loss_rate": {
+       "7": 0.039036,
+       "8": 0.011481,
+       "9": 0.003444,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "7": {
+     "n": 766,
+     "mean": 2.5352,
+     "median": 2.0,
+     "max": 8,
+     "loss_rate": {
+      "7": 0.013055,
+      "8": 0.006527,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 766,
+      "mean": 2.5352,
+      "median": 2.0,
+      "max": 8,
+      "loss_rate": {
+       "7": 0.013055,
+       "8": 0.006527,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "8": {
+     "n": 506,
+     "mean": 2.0059,
+     "median": 2.0,
+     "max": 7,
+     "loss_rate": {
+      "7": 0.003953,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 506,
+      "mean": 2.0059,
+      "median": 2.0,
+      "max": 7,
+      "loss_rate": {
+       "7": 0.003953,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "9": {
+     "n": 299,
+     "mean": 1.2843,
+     "median": 1,
+     "max": 5,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 299,
+      "mean": 1.2843,
+      "median": 1,
+      "max": 5,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "10": {
+     "n": 166,
+     "mean": 1.0,
+     "median": 1.0,
+     "max": 4,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 166,
+      "mean": 1.0,
+      "median": 1.0,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "11": {
+     "n": 63,
+     "mean": 0.6984,
+     "median": 1,
+     "max": 3,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 63,
+      "mean": 0.6984,
+      "median": 1,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "12": {
+     "n": 30,
+     "mean": 0.5667,
+     "median": 1.0,
+     "max": 1,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 30,
+      "mean": 0.5667,
+      "median": 1.0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "13": {
+     "n": 11,
+     "mean": 0.3636,
+     "median": 0,
+     "max": 2,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 11,
+      "mean": 0.3636,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "14": {
+     "n": 6,
+     "mean": 0.1667,
+     "median": 0.0,
+     "max": 1,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 6,
+      "mean": 0.1667,
+      "median": 0.0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "15": {
+     "n": 1,
+     "mean": 1.0,
+     "median": 1,
+     "max": 1,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 1,
+      "mean": 1.0,
+      "median": 1,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    }
+   },
+   "hardest": [
+    {
+     "word": "věž",
+     "errors": 17,
+     "in_A": true
+    },
+    {
+     "word": "řiť",
+     "errors": 16,
+     "in_A": true
+    },
+    {
+     "word": "jóga",
+     "errors": 14,
+     "in_A": true
+    },
+    {
+     "word": "zvěř",
+     "errors": 14,
+     "in_A": true
+    },
+    {
+     "word": "zář",
+     "errors": 14,
+     "in_A": true
+    },
+    {
+     "word": "fix",
+     "errors": 13,
+     "in_A": true
+    },
+    {
+     "word": "micka",
+     "errors": 13,
+     "in_A": true
+    },
+    {
+     "word": "vaz",
+     "errors": 13,
+     "in_A": true
+    },
+    {
+     "word": "záď",
+     "errors": 13,
+     "in_A": true
+    },
+    {
+     "word": "číča",
+     "errors": 13,
+     "in_A": true
+    },
+    {
+     "word": "šváb",
+     "errors": 13,
+     "in_A": true
+    },
+    {
+     "word": "box",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "džíny",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "fax",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "gen",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "moč",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "mříž",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "rýže",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "tuňák",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "tón",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "šéf",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "běh",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "fet",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "hon",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "jih",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "mix",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "mop",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "myška",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "péče",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "píča",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "příď",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "tým",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "zpěv",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "zub",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "zvyk",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "úsměv",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "ústa",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "úvěr",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "šála",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "šíp",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "šířka",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "šťáva",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "žánr",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "žár",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "bob",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "bon",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "bába",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "břímě",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "džíp",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "fúze",
+     "errors": 10,
+     "in_A": true
+    }
+   ],
+   "hardest_unknown": [],
+   "A": "hunspell_nouns",
+   "B": "common_hunspell",
+   "rules": "diakritika=separate,ch=two",
+   "fallback": "pattern",
+   "runtime_s": 0.78
+  },
+  {
+   "overall": {
+    "n": 23560,
+    "mean": 3.8652,
+    "median": 2.0,
+    "max": 39,
+    "loss_rate": {
+     "7": 0.148387,
+     "8": 0.127037,
+     "9": 0.111121,
+     "11": 0.091638,
+     "12": 0.08472
+    }
+   },
+   "known_in_A": {
+    "n": 20747,
+    "mean": 2.1938,
+    "median": 2,
+    "max": 17,
+    "loss_rate": {
+     "7": 0.045693,
+     "8": 0.026221,
+     "9": 0.014026,
+     "11": 0.003567,
+     "12": 0.001687
+    }
+   },
+   "unknown_in_A": {
+    "n": 2813,
+    "mean": 16.1923,
+    "median": 16,
+    "max": 39,
+    "loss_rate": {
+     "7": 0.905795,
+     "8": 0.870601,
+     "9": 0.827231,
+     "11": 0.741202,
+     "12": 0.697121
+    }
+   },
+   "by_length": {
+    "2": {
+     "n": 8,
+     "mean": 8.625,
+     "median": 2.5,
+     "max": 36,
+     "loss_rate": {
+      "7": 0.25,
+      "8": 0.25,
+      "9": 0.25,
+      "11": 0.25,
+      "12": 0.25
+     },
+     "known_in_A": {
+      "n": 6,
+      "mean": 1.6667,
+      "median": 1.5,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 2,
+      "mean": 29.5,
+      "median": 29.5,
+      "max": 36,
+      "loss_rate": {
+       "7": 1.0,
+       "8": 1.0,
+       "9": 1.0,
+       "11": 1.0,
+       "12": 1.0
+      }
+     },
+     "switched_to_static": 2
+    },
+    "3": {
+     "n": 340,
+     "mean": 8.6588,
+     "median": 7.0,
+     "max": 39,
+     "loss_rate": {
+      "7": 0.538235,
+      "8": 0.438235,
+      "9": 0.355882,
+      "11": 0.223529,
+      "12": 0.185294
+     },
+     "known_in_A": {
+      "n": 290,
+      "mean": 6.3931,
+      "median": 6.0,
+      "max": 17,
+      "loss_rate": {
+       "7": 0.458621,
+       "8": 0.344828,
+       "9": 0.251724,
+       "11": 0.106897,
+       "12": 0.065517
+      }
+     },
+     "unknown_in_A": {
+      "n": 50,
+      "mean": 21.8,
+      "median": 22.0,
+      "max": 39,
+      "loss_rate": {
+       "7": 1.0,
+       "8": 0.98,
+       "9": 0.96,
+       "11": 0.9,
+       "12": 0.88
+      }
+     },
+     "switched_to_static": 50
+    },
+    "4": {
+     "n": 1140,
+     "mean": 7.4246,
+     "median": 6.0,
+     "max": 37,
+     "loss_rate": {
+      "7": 0.399123,
+      "8": 0.301754,
+      "9": 0.234211,
+      "11": 0.158772,
+      "12": 0.137719
+     },
+     "known_in_A": {
+      "n": 953,
+      "mean": 5.1427,
+      "median": 5,
+      "max": 14,
+      "loss_rate": {
+       "7": 0.288562,
+       "8": 0.181532,
+       "9": 0.10703,
+       "11": 0.027282,
+       "12": 0.011542
+      }
+     },
+     "unknown_in_A": {
+      "n": 187,
+      "mean": 19.0535,
+      "median": 18,
+      "max": 37,
+      "loss_rate": {
+       "7": 0.962567,
+       "8": 0.914439,
+       "9": 0.882353,
+       "11": 0.828877,
+       "12": 0.780749
+      }
+     },
+     "switched_to_static": 187
+    },
+    "5": {
+     "n": 2394,
+     "mean": 6.4762,
+     "median": 5.0,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.289891,
+      "8": 0.227235,
+      "9": 0.182122,
+      "11": 0.138262,
+      "12": 0.125731
+     },
+     "known_in_A": {
+      "n": 1997,
+      "mean": 4.343,
+      "median": 4,
+      "max": 13,
+      "loss_rate": {
+       "7": 0.161743,
+       "8": 0.094642,
+       "9": 0.04657,
+       "11": 0.008012,
+       "12": 0.002504
+      }
+     },
+     "unknown_in_A": {
+      "n": 397,
+      "mean": 17.2065,
+      "median": 17,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.934509,
+       "8": 0.894207,
+       "9": 0.86398,
+       "11": 0.793451,
+       "12": 0.745592
+      }
+     },
+     "switched_to_static": 394
+    },
+    "6": {
+     "n": 3092,
+     "mean": 5.3525,
+     "median": 4.0,
+     "max": 36,
+     "loss_rate": {
+      "7": 0.184347,
+      "8": 0.155239,
+      "9": 0.134217,
+      "11": 0.117076,
+      "12": 0.107697
+     },
+     "known_in_A": {
+      "n": 2611,
+      "mean": 3.2601,
+      "median": 3,
+      "max": 11,
+      "loss_rate": {
+       "7": 0.049023,
+       "8": 0.020682,
+       "9": 0.005362,
+       "11": 0.000383,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 481,
+      "mean": 16.711,
+      "median": 17,
+      "max": 36,
+      "loss_rate": {
+       "7": 0.918919,
+       "8": 0.885655,
+       "9": 0.83368,
+       "11": 0.75052,
+       "12": 0.692308
+      }
+     },
+     "switched_to_static": 481
+    },
+    "7": {
+     "n": 3837,
+     "mean": 4.6763,
+     "median": 3,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.163148,
+      "8": 0.143341,
+      "9": 0.131092,
+      "11": 0.114934,
+      "12": 0.108679
+     },
+     "known_in_A": {
+      "n": 3223,
+      "mean": 2.5808,
+      "median": 2,
+      "max": 9,
+      "loss_rate": {
+       "7": 0.02327,
+       "8": 0.008688,
+       "9": 0.002792,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 614,
+      "mean": 15.6759,
+      "median": 16.0,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.897394,
+       "8": 0.850163,
+       "9": 0.80456,
+       "11": 0.718241,
+       "12": 0.679153
+      }
+     },
+     "switched_to_static": 612
+    },
+    "8": {
+     "n": 3685,
+     "mean": 3.5829,
+     "median": 2,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.114247,
+      "8": 0.106106,
+      "9": 0.101764,
+      "11": 0.08711,
+      "12": 0.084125
+     },
+     "known_in_A": {
+      "n": 3234,
+      "mean": 1.9651,
+      "median": 2.0,
+      "max": 7,
+      "loss_rate": {
+       "7": 0.004329,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 451,
+      "mean": 15.184,
+      "median": 15,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.902439,
+       "8": 0.866962,
+       "9": 0.831486,
+       "11": 0.711752,
+       "12": 0.687361
+      }
+     },
+     "switched_to_static": 451
+    },
+    "9": {
+     "n": 3012,
+     "mean": 2.6962,
+     "median": 1.0,
+     "max": 36,
+     "loss_rate": {
+      "7": 0.086321,
+      "8": 0.084329,
+      "9": 0.079349,
+      "11": 0.070717,
+      "12": 0.064077
+     },
+     "known_in_A": {
+      "n": 2714,
+      "mean": 1.3224,
+      "median": 1.0,
+      "max": 6,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 298,
+      "mean": 15.2081,
+      "median": 14.0,
+      "max": 36,
+      "loss_rate": {
+       "7": 0.872483,
+       "8": 0.852349,
+       "9": 0.802013,
+       "11": 0.714765,
+       "12": 0.647651
+      }
+     },
+     "switched_to_static": 298
+    },
+    "10": {
+     "n": 2206,
+     "mean": 1.9701,
+     "median": 1.0,
+     "max": 34,
+     "loss_rate": {
+      "7": 0.063917,
+      "8": 0.06301,
+      "9": 0.059383,
+      "11": 0.05349,
+      "12": 0.050771
+     },
+     "known_in_A": {
+      "n": 2043,
+      "mean": 0.9041,
+      "median": 1,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 163,
+      "mean": 15.3313,
+      "median": 14,
+      "max": 34,
+      "loss_rate": {
+       "7": 0.865031,
+       "8": 0.852761,
+       "9": 0.803681,
+       "11": 0.723926,
+       "12": 0.687117
+      }
+     },
+     "switched_to_static": 163
+    },
+    "11": {
+     "n": 1609,
+     "mean": 1.3089,
+     "median": 0,
+     "max": 33,
+     "loss_rate": {
+      "7": 0.045991,
+      "8": 0.044748,
+      "9": 0.042262,
+      "11": 0.036669,
+      "12": 0.034804
+     },
+     "known_in_A": {
+      "n": 1524,
+      "mean": 0.5499,
+      "median": 0.0,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 85,
+      "mean": 14.9176,
+      "median": 14,
+      "max": 33,
+      "loss_rate": {
+       "7": 0.870588,
+       "8": 0.847059,
+       "9": 0.8,
+       "11": 0.694118,
+       "12": 0.658824
+      }
+     },
+     "switched_to_static": 85
+    },
+    "12": {
+     "n": 990,
+     "mean": 0.9141,
+     "median": 0.0,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.031313,
+      "8": 0.030303,
+      "9": 0.026263,
+      "11": 0.024242,
+      "12": 0.023232
+     },
+     "known_in_A": {
+      "n": 954,
+      "mean": 0.3711,
+      "median": 0.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 36,
+      "mean": 15.3056,
+      "median": 15.0,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.861111,
+       "8": 0.833333,
+       "9": 0.722222,
+       "11": 0.666667,
+       "12": 0.638889
+      }
+     },
+     "switched_to_static": 36
+    },
+    "13": {
+     "n": 650,
+     "mean": 0.7985,
+     "median": 0.0,
+     "max": 24,
+     "loss_rate": {
+      "7": 0.035385,
+      "8": 0.033846,
+      "9": 0.029231,
+      "11": 0.024615,
+      "12": 0.023077
+     },
+     "known_in_A": {
+      "n": 623,
+      "mean": 0.2536,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 27,
+      "mean": 13.3704,
+      "median": 13,
+      "max": 24,
+      "loss_rate": {
+       "7": 0.851852,
+       "8": 0.814815,
+       "9": 0.703704,
+       "11": 0.592593,
+       "12": 0.555556
+      }
+     },
+     "switched_to_static": 27
+    },
+    "14": {
+     "n": 392,
+     "mean": 0.676,
+     "median": 0.0,
+     "max": 30,
+     "loss_rate": {
+      "7": 0.022959,
+      "8": 0.022959,
+      "9": 0.022959,
+      "11": 0.022959,
+      "12": 0.020408
+     },
+     "known_in_A": {
+      "n": 378,
+      "mean": 0.1984,
+      "median": 0.0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 14,
+      "mean": 13.5714,
+      "median": 14.0,
+      "max": 30,
+      "loss_rate": {
+       "7": 0.642857,
+       "8": 0.642857,
+       "9": 0.642857,
+       "11": 0.642857,
+       "12": 0.571429
+      }
+     },
+     "switched_to_static": 14
+    },
+    "15": {
+     "n": 205,
+     "mean": 0.6049,
+     "median": 0,
+     "max": 15,
+     "loss_rate": {
+      "7": 0.034146,
+      "8": 0.034146,
+      "9": 0.034146,
+      "11": 0.029268,
+      "12": 0.029268
+     },
+     "known_in_A": {
+      "n": 197,
+      "mean": 0.1523,
+      "median": 0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 8,
+      "mean": 11.75,
+      "median": 13.0,
+      "max": 15,
+      "loss_rate": {
+       "7": 0.875,
+       "8": 0.875,
+       "9": 0.875,
+       "11": 0.75,
+       "12": 0.75
+      }
+     },
+     "switched_to_static": 8
+    }
+   },
+   "hardest": [
+    {
+     "word": "rúr",
+     "errors": 39,
+     "in_A": false
+    },
+    {
+     "word": "úpa",
+     "errors": 38,
+     "in_A": false
+    },
+    {
+     "word": "naďa",
+     "errors": 37,
+     "in_A": false
+    },
+    {
+     "word": "aš",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "kanaďanka",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "kiwi",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "ottawa",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "quebec",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "sleď",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "žďas",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "žďár",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "aqualung",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "dům",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "erwin",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "falklanďanka",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "kůň",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "maďarka",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "nůž",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "priwin",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "rwanda",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "sůl",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "urquhart",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "wales",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "wettin",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "čaďanka",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "choť",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "déšť",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "děj",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "granaďanka",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "káťa",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "luďka",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "oběť",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "péťa",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "rtuť",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "rwanďanka",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "twitter",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "uganďanka",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "barbuďanka",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "burunďanka",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "holanďanka",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "islanďanka",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "kapverďanka",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "keňa",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "miquelon",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "plášť",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "růžďka",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "soňa",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "srůst",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "taťána",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "tmáň",
+     "errors": 33,
+     "in_A": false
+    }
+   ],
+   "hardest_unknown": [
+    {
+     "word": "rúr",
+     "errors": 39
+    },
+    {
+     "word": "úpa",
+     "errors": 38
+    },
+    {
+     "word": "naďa",
+     "errors": 37
+    },
+    {
+     "word": "aš",
+     "errors": 36
+    },
+    {
+     "word": "kanaďanka",
+     "errors": 36
+    },
+    {
+     "word": "kiwi",
+     "errors": 36
+    },
+    {
+     "word": "ottawa",
+     "errors": 36
+    },
+    {
+     "word": "quebec",
+     "errors": 36
+    },
+    {
+     "word": "sleď",
+     "errors": 36
+    },
+    {
+     "word": "žďas",
+     "errors": 36
+    },
+    {
+     "word": "žďár",
+     "errors": 36
+    },
+    {
+     "word": "aqualung",
+     "errors": 35
+    },
+    {
+     "word": "dům",
+     "errors": 35
+    },
+    {
+     "word": "erwin",
+     "errors": 35
+    },
+    {
+     "word": "falklanďanka",
+     "errors": 35
+    },
+    {
+     "word": "kůň",
+     "errors": 35
+    },
+    {
+     "word": "maďarka",
+     "errors": 35
+    },
+    {
+     "word": "nůž",
+     "errors": 35
+    },
+    {
+     "word": "priwin",
+     "errors": 35
+    },
+    {
+     "word": "rwanda",
+     "errors": 35
+    },
+    {
+     "word": "sůl",
+     "errors": 35
+    },
+    {
+     "word": "urquhart",
+     "errors": 35
+    },
+    {
+     "word": "wales",
+     "errors": 35
+    },
+    {
+     "word": "wettin",
+     "errors": 35
+    },
+    {
+     "word": "čaďanka",
+     "errors": 35
+    },
+    {
+     "word": "choť",
+     "errors": 34
+    },
+    {
+     "word": "déšť",
+     "errors": 34
+    },
+    {
+     "word": "děj",
+     "errors": 34
+    },
+    {
+     "word": "granaďanka",
+     "errors": 34
+    },
+    {
+     "word": "káťa",
+     "errors": 34
+    },
+    {
+     "word": "luďka",
+     "errors": 34
+    },
+    {
+     "word": "oběť",
+     "errors": 34
+    },
+    {
+     "word": "péťa",
+     "errors": 34
+    },
+    {
+     "word": "rtuť",
+     "errors": 34
+    },
+    {
+     "word": "rwanďanka",
+     "errors": 34
+    },
+    {
+     "word": "twitter",
+     "errors": 34
+    },
+    {
+     "word": "uganďanka",
+     "errors": 34
+    },
+    {
+     "word": "barbuďanka",
+     "errors": 33
+    },
+    {
+     "word": "burunďanka",
+     "errors": 33
+    },
+    {
+     "word": "holanďanka",
+     "errors": 33
+    },
+    {
+     "word": "islanďanka",
+     "errors": 33
+    },
+    {
+     "word": "kapverďanka",
+     "errors": 33
+    },
+    {
+     "word": "keňa",
+     "errors": 33
+    },
+    {
+     "word": "miquelon",
+     "errors": 33
+    },
+    {
+     "word": "plášť",
+     "errors": 33
+    },
+    {
+     "word": "růžďka",
+     "errors": 33
+    },
+    {
+     "word": "soňa",
+     "errors": 33
+    },
+    {
+     "word": "srůst",
+     "errors": 33
+    },
+    {
+     "word": "taťána",
+     "errors": 33
+    },
+    {
+     "word": "tmáň",
+     "errors": 33
+    }
+   ],
+   "A": "hunspell_nouns",
+   "B": "hrubos_nouns",
+   "rules": "diakritika=separate,ch=two",
+   "fallback": "static",
+   "runtime_s": 1.61
+  },
+  {
+   "overall": {
+    "n": 23560,
+    "mean": 3.8513,
+    "median": 2.0,
+    "max": 39,
+    "loss_rate": {
+     "7": 0.148599,
+     "8": 0.12708,
+     "9": 0.110866,
+     "11": 0.090917,
+     "12": 0.083829
+    }
+   },
+   "known_in_A": {
+    "n": 20747,
+    "mean": 2.1938,
+    "median": 2,
+    "max": 17,
+    "loss_rate": {
+     "7": 0.045693,
+     "8": 0.026221,
+     "9": 0.014026,
+     "11": 0.003567,
+     "12": 0.001687
+    }
+   },
+   "unknown_in_A": {
+    "n": 2813,
+    "mean": 16.0764,
+    "median": 16,
+    "max": 39,
+    "loss_rate": {
+     "7": 0.907572,
+     "8": 0.870956,
+     "9": 0.825098,
+     "11": 0.735158,
+     "12": 0.689655
+    }
+   },
+   "by_length": {
+    "2": {
+     "n": 8,
+     "mean": 8.625,
+     "median": 2.5,
+     "max": 36,
+     "loss_rate": {
+      "7": 0.25,
+      "8": 0.25,
+      "9": 0.25,
+      "11": 0.25,
+      "12": 0.25
+     },
+     "known_in_A": {
+      "n": 6,
+      "mean": 1.6667,
+      "median": 1.5,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 2,
+      "mean": 29.5,
+      "median": 29.5,
+      "max": 36,
+      "loss_rate": {
+       "7": 1.0,
+       "8": 1.0,
+       "9": 1.0,
+       "11": 1.0,
+       "12": 1.0
+      }
+     },
+     "switched_to_static": 2
+    },
+    "3": {
+     "n": 340,
+     "mean": 8.6088,
+     "median": 7.0,
+     "max": 39,
+     "loss_rate": {
+      "7": 0.538235,
+      "8": 0.438235,
+      "9": 0.355882,
+      "11": 0.220588,
+      "12": 0.182353
+     },
+     "known_in_A": {
+      "n": 290,
+      "mean": 6.3931,
+      "median": 6.0,
+      "max": 17,
+      "loss_rate": {
+       "7": 0.458621,
+       "8": 0.344828,
+       "9": 0.251724,
+       "11": 0.106897,
+       "12": 0.065517
+      }
+     },
+     "unknown_in_A": {
+      "n": 50,
+      "mean": 21.46,
+      "median": 21.5,
+      "max": 39,
+      "loss_rate": {
+       "7": 1.0,
+       "8": 0.98,
+       "9": 0.96,
+       "11": 0.88,
+       "12": 0.86
+      }
+     },
+     "switched_to_static": 50
+    },
+    "4": {
+     "n": 1140,
+     "mean": 7.4465,
+     "median": 6.0,
+     "max": 37,
+     "loss_rate": {
+      "7": 0.398246,
+      "8": 0.302632,
+      "9": 0.236842,
+      "11": 0.161404,
+      "12": 0.139474
+     },
+     "known_in_A": {
+      "n": 953,
+      "mean": 5.1427,
+      "median": 5,
+      "max": 14,
+      "loss_rate": {
+       "7": 0.288562,
+       "8": 0.181532,
+       "9": 0.10703,
+       "11": 0.027282,
+       "12": 0.011542
+      }
+     },
+     "unknown_in_A": {
+      "n": 187,
+      "mean": 19.1872,
+      "median": 18,
+      "max": 37,
+      "loss_rate": {
+       "7": 0.957219,
+       "8": 0.919786,
+       "9": 0.898396,
+       "11": 0.84492,
+       "12": 0.791444
+      }
+     },
+     "switched_to_static": 187
+    },
+    "5": {
+     "n": 2394,
+     "mean": 6.4599,
+     "median": 5.0,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.290309,
+      "8": 0.22807,
+      "9": 0.18254,
+      "11": 0.136591,
+      "12": 0.124896
+     },
+     "known_in_A": {
+      "n": 1997,
+      "mean": 4.343,
+      "median": 4,
+      "max": 13,
+      "loss_rate": {
+       "7": 0.161743,
+       "8": 0.094642,
+       "9": 0.04657,
+       "11": 0.008012,
+       "12": 0.002504
+      }
+     },
+     "unknown_in_A": {
+      "n": 397,
+      "mean": 17.1083,
+      "median": 17,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.937028,
+       "8": 0.899244,
+       "9": 0.866499,
+       "11": 0.783375,
+       "12": 0.740554
+      }
+     },
+     "switched_to_static": 394
+    },
+    "6": {
+     "n": 3092,
+     "mean": 5.338,
+     "median": 4.0,
+     "max": 36,
+     "loss_rate": {
+      "7": 0.185317,
+      "8": 0.15621,
+      "9": 0.137128,
+      "11": 0.1174,
+      "12": 0.105433
+     },
+     "known_in_A": {
+      "n": 2611,
+      "mean": 3.2601,
+      "median": 3,
+      "max": 11,
+      "loss_rate": {
+       "7": 0.049023,
+       "8": 0.020682,
+       "9": 0.005362,
+       "11": 0.000383,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 481,
+      "mean": 16.6175,
+      "median": 16,
+      "max": 36,
+      "loss_rate": {
+       "7": 0.925156,
+       "8": 0.891892,
+       "9": 0.852391,
+       "11": 0.752599,
+       "12": 0.677755
+      }
+     },
+     "switched_to_static": 481
+    },
+    "7": {
+     "n": 3837,
+     "mean": 4.644,
+     "median": 3,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.164191,
+      "8": 0.144644,
+      "9": 0.13031,
+      "11": 0.112849,
+      "12": 0.108418
+     },
+     "known_in_A": {
+      "n": 3223,
+      "mean": 2.5808,
+      "median": 2,
+      "max": 9,
+      "loss_rate": {
+       "7": 0.02327,
+       "8": 0.008688,
+       "9": 0.002792,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 614,
+      "mean": 15.4739,
+      "median": 16.0,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.903909,
+       "8": 0.858306,
+       "9": 0.799674,
+       "11": 0.705212,
+       "12": 0.677524
+      }
+     },
+     "switched_to_static": 612
+    },
+    "8": {
+     "n": 3685,
+     "mean": 3.5821,
+     "median": 2,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.115332,
+      "8": 0.106377,
+      "9": 0.101221,
+      "11": 0.087924,
+      "12": 0.083039
+     },
+     "known_in_A": {
+      "n": 3234,
+      "mean": 1.9651,
+      "median": 2.0,
+      "max": 7,
+      "loss_rate": {
+       "7": 0.004329,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 451,
+      "mean": 15.1774,
+      "median": 15,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.911308,
+       "8": 0.86918,
+       "9": 0.827051,
+       "11": 0.718404,
+       "12": 0.678492
+      }
+     },
+     "switched_to_static": 451
+    },
+    "9": {
+     "n": 3012,
+     "mean": 2.6773,
+     "median": 1.0,
+     "max": 36,
+     "loss_rate": {
+      "7": 0.085989,
+      "8": 0.083333,
+      "9": 0.077025,
+      "11": 0.068725,
+      "12": 0.063413
+     },
+     "known_in_A": {
+      "n": 2714,
+      "mean": 1.3224,
+      "median": 1.0,
+      "max": 6,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 298,
+      "mean": 15.0168,
+      "median": 14.0,
+      "max": 36,
+      "loss_rate": {
+       "7": 0.869128,
+       "8": 0.842282,
+       "9": 0.778523,
+       "11": 0.694631,
+       "12": 0.64094
+      }
+     },
+     "switched_to_static": 298
+    },
+    "10": {
+     "n": 2206,
+     "mean": 1.9574,
+     "median": 1.0,
+     "max": 34,
+     "loss_rate": {
+      "7": 0.062103,
+      "8": 0.060743,
+      "9": 0.05757,
+      "11": 0.052584,
+      "12": 0.049411
+     },
+     "known_in_A": {
+      "n": 2043,
+      "mean": 0.9041,
+      "median": 1,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 163,
+      "mean": 15.1595,
+      "median": 14,
+      "max": 34,
+      "loss_rate": {
+       "7": 0.840491,
+       "8": 0.822086,
+       "9": 0.779141,
+       "11": 0.711656,
+       "12": 0.668712
+      }
+     },
+     "switched_to_static": 163
+    },
+    "11": {
+     "n": 1609,
+     "mean": 1.2909,
+     "median": 0,
+     "max": 33,
+     "loss_rate": {
+      "7": 0.04537,
+      "8": 0.042884,
+      "9": 0.040398,
+      "11": 0.034804,
+      "12": 0.033561
+     },
+     "known_in_A": {
+      "n": 1524,
+      "mean": 0.5499,
+      "median": 0.0,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 85,
+      "mean": 14.5765,
+      "median": 14,
+      "max": 33,
+      "loss_rate": {
+       "7": 0.858824,
+       "8": 0.811765,
+       "9": 0.764706,
+       "11": 0.658824,
+       "12": 0.635294
+      }
+     },
+     "switched_to_static": 85
+    },
+    "12": {
+     "n": 990,
+     "mean": 0.9061,
+     "median": 0.0,
+     "max": 35,
+     "loss_rate": {
+      "7": 0.031313,
+      "8": 0.030303,
+      "9": 0.026263,
+      "11": 0.024242,
+      "12": 0.023232
+     },
+     "known_in_A": {
+      "n": 954,
+      "mean": 0.3711,
+      "median": 0.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 36,
+      "mean": 15.0833,
+      "median": 15.0,
+      "max": 35,
+      "loss_rate": {
+       "7": 0.861111,
+       "8": 0.833333,
+       "9": 0.722222,
+       "11": 0.666667,
+       "12": 0.638889
+      }
+     },
+     "switched_to_static": 36
+    },
+    "13": {
+     "n": 650,
+     "mean": 0.7969,
+     "median": 0.0,
+     "max": 24,
+     "loss_rate": {
+      "7": 0.035385,
+      "8": 0.033846,
+      "9": 0.029231,
+      "11": 0.024615,
+      "12": 0.021538
+     },
+     "known_in_A": {
+      "n": 623,
+      "mean": 0.2536,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 27,
+      "mean": 13.3333,
+      "median": 12,
+      "max": 24,
+      "loss_rate": {
+       "7": 0.851852,
+       "8": 0.814815,
+       "9": 0.703704,
+       "11": 0.592593,
+       "12": 0.518519
+      }
+     },
+     "switched_to_static": 27
+    },
+    "14": {
+     "n": 392,
+     "mean": 0.676,
+     "median": 0.0,
+     "max": 30,
+     "loss_rate": {
+      "7": 0.022959,
+      "8": 0.022959,
+      "9": 0.022959,
+      "11": 0.022959,
+      "12": 0.020408
+     },
+     "known_in_A": {
+      "n": 378,
+      "mean": 0.1984,
+      "median": 0.0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 14,
+      "mean": 13.5714,
+      "median": 14.0,
+      "max": 30,
+      "loss_rate": {
+       "7": 0.642857,
+       "8": 0.642857,
+       "9": 0.642857,
+       "11": 0.642857,
+       "12": 0.571429
+      }
+     },
+     "switched_to_static": 14
+    },
+    "15": {
+     "n": 205,
+     "mean": 0.6049,
+     "median": 0,
+     "max": 15,
+     "loss_rate": {
+      "7": 0.034146,
+      "8": 0.034146,
+      "9": 0.034146,
+      "11": 0.029268,
+      "12": 0.029268
+     },
+     "known_in_A": {
+      "n": 197,
+      "mean": 0.1523,
+      "median": 0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 8,
+      "mean": 11.75,
+      "median": 13.0,
+      "max": 15,
+      "loss_rate": {
+       "7": 0.875,
+       "8": 0.875,
+       "9": 0.875,
+       "11": 0.75,
+       "12": 0.75
+      }
+     },
+     "switched_to_static": 8
+    }
+   },
+   "hardest": [
+    {
+     "word": "rúr",
+     "errors": 39,
+     "in_A": false
+    },
+    {
+     "word": "úpa",
+     "errors": 38,
+     "in_A": false
+    },
+    {
+     "word": "naďa",
+     "errors": 37,
+     "in_A": false
+    },
+    {
+     "word": "aš",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "kanaďanka",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "kiwi",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "ottawa",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "quebec",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "sleď",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "žďas",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "žďár",
+     "errors": 36,
+     "in_A": false
+    },
+    {
+     "word": "aqualung",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "dům",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "erwin",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "falklanďanka",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "maďarka",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "nůž",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "priwin",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "rwanda",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "sůl",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "urquhart",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "wales",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "wettin",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "čaďanka",
+     "errors": 35,
+     "in_A": false
+    },
+    {
+     "word": "choť",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "déšť",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "granaďanka",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "káťa",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "luďka",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "oběť",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "péťa",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "rtuť",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "rwanďanka",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "twitter",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "uganďanka",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "šeď",
+     "errors": 34,
+     "in_A": false
+    },
+    {
+     "word": "barbuďanka",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "burunďanka",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "holanďanka",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "islanďanka",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "kapverďanka",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "keňa",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "miquelon",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "plášť",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "růžďka",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "soňa",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "srůst",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "taťána",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "tmáň",
+     "errors": 33,
+     "in_A": false
+    },
+    {
+     "word": "táňa",
+     "errors": 33,
+     "in_A": false
+    }
+   ],
+   "hardest_unknown": [
+    {
+     "word": "rúr",
+     "errors": 39
+    },
+    {
+     "word": "úpa",
+     "errors": 38
+    },
+    {
+     "word": "naďa",
+     "errors": 37
+    },
+    {
+     "word": "aš",
+     "errors": 36
+    },
+    {
+     "word": "kanaďanka",
+     "errors": 36
+    },
+    {
+     "word": "kiwi",
+     "errors": 36
+    },
+    {
+     "word": "ottawa",
+     "errors": 36
+    },
+    {
+     "word": "quebec",
+     "errors": 36
+    },
+    {
+     "word": "sleď",
+     "errors": 36
+    },
+    {
+     "word": "žďas",
+     "errors": 36
+    },
+    {
+     "word": "žďár",
+     "errors": 36
+    },
+    {
+     "word": "aqualung",
+     "errors": 35
+    },
+    {
+     "word": "dům",
+     "errors": 35
+    },
+    {
+     "word": "erwin",
+     "errors": 35
+    },
+    {
+     "word": "falklanďanka",
+     "errors": 35
+    },
+    {
+     "word": "maďarka",
+     "errors": 35
+    },
+    {
+     "word": "nůž",
+     "errors": 35
+    },
+    {
+     "word": "priwin",
+     "errors": 35
+    },
+    {
+     "word": "rwanda",
+     "errors": 35
+    },
+    {
+     "word": "sůl",
+     "errors": 35
+    },
+    {
+     "word": "urquhart",
+     "errors": 35
+    },
+    {
+     "word": "wales",
+     "errors": 35
+    },
+    {
+     "word": "wettin",
+     "errors": 35
+    },
+    {
+     "word": "čaďanka",
+     "errors": 35
+    },
+    {
+     "word": "choť",
+     "errors": 34
+    },
+    {
+     "word": "déšť",
+     "errors": 34
+    },
+    {
+     "word": "granaďanka",
+     "errors": 34
+    },
+    {
+     "word": "káťa",
+     "errors": 34
+    },
+    {
+     "word": "luďka",
+     "errors": 34
+    },
+    {
+     "word": "oběť",
+     "errors": 34
+    },
+    {
+     "word": "péťa",
+     "errors": 34
+    },
+    {
+     "word": "rtuť",
+     "errors": 34
+    },
+    {
+     "word": "rwanďanka",
+     "errors": 34
+    },
+    {
+     "word": "twitter",
+     "errors": 34
+    },
+    {
+     "word": "uganďanka",
+     "errors": 34
+    },
+    {
+     "word": "šeď",
+     "errors": 34
+    },
+    {
+     "word": "barbuďanka",
+     "errors": 33
+    },
+    {
+     "word": "burunďanka",
+     "errors": 33
+    },
+    {
+     "word": "holanďanka",
+     "errors": 33
+    },
+    {
+     "word": "islanďanka",
+     "errors": 33
+    },
+    {
+     "word": "kapverďanka",
+     "errors": 33
+    },
+    {
+     "word": "keňa",
+     "errors": 33
+    },
+    {
+     "word": "miquelon",
+     "errors": 33
+    },
+    {
+     "word": "plášť",
+     "errors": 33
+    },
+    {
+     "word": "růžďka",
+     "errors": 33
+    },
+    {
+     "word": "soňa",
+     "errors": 33
+    },
+    {
+     "word": "srůst",
+     "errors": 33
+    },
+    {
+     "word": "taťána",
+     "errors": 33
+    },
+    {
+     "word": "tmáň",
+     "errors": 33
+    },
+    {
+     "word": "táňa",
+     "errors": 33
+    }
+   ],
+   "A": "hunspell_nouns",
+   "B": "hrubos_nouns",
+   "rules": "diakritika=separate,ch=two",
+   "fallback": "pattern",
+   "runtime_s": 62.18
+  },
+  {
+   "overall": {
+    "n": 30473,
+    "mean": 9.0507,
+    "median": 9,
+    "max": 23,
+    "loss_rate": {
+     "7": 0.711449,
+     "8": 0.647787,
+     "9": 0.572474,
+     "11": 0.410462,
+     "12": 0.325075
+    }
+   },
+   "known_in_A": {
+    "n": 4333,
+    "mean": 2.0817,
+    "median": 2,
+    "max": 12,
+    "loss_rate": {
+     "7": 0.021694,
+     "8": 0.008539,
+     "9": 0.003231,
+     "11": 0.000462,
+     "12": 0.000231
+    }
+   },
+   "unknown_in_A": {
+    "n": 26140,
+    "mean": 10.2059,
+    "median": 10.0,
+    "max": 23,
+    "loss_rate": {
+     "7": 0.825784,
+     "8": 0.753749,
+     "9": 0.666832,
+     "11": 0.478424,
+     "12": 0.378921
+    }
+   },
+   "by_length": {
+    "2": {
+     "n": 9,
+     "mean": 1.5556,
+     "median": 1,
+     "max": 4,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 8,
+      "mean": 1.25,
+      "median": 1.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1,
+      "mean": 4.0,
+      "median": 4,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "switched_to_static": 1
+    },
+    "3": {
+     "n": 321,
+     "mean": 7.7539,
+     "median": 7,
+     "max": 21,
+     "loss_rate": {
+      "7": 0.510903,
+      "8": 0.404984,
+      "9": 0.333333,
+      "11": 0.261682,
+      "12": 0.205607
+     },
+     "known_in_A": {
+      "n": 198,
+      "mean": 4.9646,
+      "median": 5.0,
+      "max": 12,
+      "loss_rate": {
+       "7": 0.277778,
+       "8": 0.151515,
+       "9": 0.065657,
+       "11": 0.010101,
+       "12": 0.005051
+      }
+     },
+     "unknown_in_A": {
+      "n": 123,
+      "mean": 12.2439,
+      "median": 12,
+      "max": 21,
+      "loss_rate": {
+       "7": 0.886179,
+       "8": 0.813008,
+       "9": 0.764228,
+       "11": 0.666667,
+       "12": 0.528455
+      }
+     },
+     "switched_to_static": 120
+    },
+    "4": {
+     "n": 1133,
+     "mean": 8.1333,
+     "median": 6,
+     "max": 23,
+     "loss_rate": {
+      "7": 0.49338,
+      "8": 0.440424,
+      "9": 0.403354,
+      "11": 0.343336,
+      "12": 0.305384
+     },
+     "known_in_A": {
+      "n": 531,
+      "mean": 3.7081,
+      "median": 4,
+      "max": 9,
+      "loss_rate": {
+       "7": 0.062147,
+       "8": 0.013183,
+       "9": 0.001883,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 602,
+      "mean": 12.0365,
+      "median": 12.0,
+      "max": 23,
+      "loss_rate": {
+       "7": 0.873754,
+       "8": 0.817276,
+       "9": 0.757475,
+       "11": 0.646179,
+       "12": 0.574751
+      }
+     },
+     "switched_to_static": 598
+    },
+    "5": {
+     "n": 2597,
+     "mean": 8.4698,
+     "median": 8,
+     "max": 21,
+     "loss_rate": {
+      "7": 0.562957,
+      "8": 0.512129,
+      "9": 0.470158,
+      "11": 0.387755,
+      "12": 0.341548
+     },
+     "known_in_A": {
+      "n": 893,
+      "mean": 2.8578,
+      "median": 3,
+      "max": 7,
+      "loss_rate": {
+       "7": 0.006719,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1704,
+      "mean": 11.4108,
+      "median": 12.0,
+      "max": 21,
+      "loss_rate": {
+       "7": 0.85446,
+       "8": 0.780516,
+       "9": 0.716549,
+       "11": 0.590962,
+       "12": 0.52054
+      }
+     },
+     "switched_to_static": 1699
+    },
+    "6": {
+     "n": 3540,
+     "mean": 8.6367,
+     "median": 9.0,
+     "max": 21,
+     "loss_rate": {
+      "7": 0.631638,
+      "8": 0.581073,
+      "9": 0.526554,
+      "11": 0.413842,
+      "12": 0.338418
+     },
+     "known_in_A": {
+      "n": 860,
+      "mean": 1.957,
+      "median": 2.0,
+      "max": 5,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 2680,
+      "mean": 10.7802,
+      "median": 11.0,
+      "max": 21,
+      "loss_rate": {
+       "7": 0.834328,
+       "8": 0.767537,
+       "9": 0.695522,
+       "11": 0.546642,
+       "12": 0.447015
+      }
+     },
+     "switched_to_static": 2675
+    },
+    "7": {
+     "n": 4511,
+     "mean": 9.008,
+     "median": 10,
+     "max": 20,
+     "loss_rate": {
+      "7": 0.696076,
+      "8": 0.640656,
+      "9": 0.575704,
+      "11": 0.418089,
+      "12": 0.344491
+     },
+     "known_in_A": {
+      "n": 762,
+      "mean": 1.437,
+      "median": 1.0,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 3749,
+      "mean": 10.5468,
+      "median": 11,
+      "max": 20,
+      "loss_rate": {
+       "7": 0.837557,
+       "8": 0.770872,
+       "9": 0.692718,
+       "11": 0.503067,
+       "12": 0.414511
+      }
+     },
+     "switched_to_static": 3747
+    },
+    "8": {
+     "n": 4790,
+     "mean": 9.0864,
+     "median": 9.0,
+     "max": 21,
+     "loss_rate": {
+      "7": 0.735282,
+      "8": 0.670564,
+      "9": 0.572025,
+      "11": 0.401253,
+      "12": 0.316493
+     },
+     "known_in_A": {
+      "n": 506,
+      "mean": 0.9071,
+      "median": 1.0,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 4284,
+      "mean": 10.0525,
+      "median": 10.0,
+      "max": 21,
+      "loss_rate": {
+       "7": 0.822129,
+       "8": 0.749767,
+       "9": 0.639589,
+       "11": 0.448646,
+       "12": 0.353875
+      }
+     },
+     "switched_to_static": 4283
+    },
+    "9": {
+     "n": 4224,
+     "mean": 9.2668,
+     "median": 9.0,
+     "max": 20,
+     "loss_rate": {
+      "7": 0.754972,
+      "8": 0.673295,
+      "9": 0.58215,
+      "11": 0.415483,
+      "12": 0.3241
+     },
+     "known_in_A": {
+      "n": 298,
+      "mean": 0.6074,
+      "median": 0.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 3926,
+      "mean": 9.9241,
+      "median": 10.0,
+      "max": 20,
+      "loss_rate": {
+       "7": 0.812277,
+       "8": 0.724401,
+       "9": 0.626337,
+       "11": 0.44702,
+       "12": 0.348701
+      }
+     },
+     "switched_to_static": 3925
+    },
+    "10": {
+     "n": 3265,
+     "mean": 9.1308,
+     "median": 9,
+     "max": 19,
+     "loss_rate": {
+      "7": 0.763859,
+      "8": 0.678714,
+      "9": 0.584074,
+      "11": 0.394793,
+      "12": 0.313936
+     },
+     "known_in_A": {
+      "n": 166,
+      "mean": 0.4337,
+      "median": 0.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 3099,
+      "mean": 9.5966,
+      "median": 10,
+      "max": 19,
+      "loss_rate": {
+       "7": 0.804776,
+       "8": 0.715069,
+       "9": 0.61536,
+       "11": 0.415941,
+       "12": 0.330752
+      }
+     },
+     "switched_to_static": 3099
+    },
+    "11": {
+     "n": 2447,
+     "mean": 9.4373,
+     "median": 10,
+     "max": 19,
+     "loss_rate": {
+      "7": 0.775235,
+      "8": 0.705353,
+      "9": 0.623212,
+      "11": 0.427462,
+      "12": 0.32121
+     },
+     "known_in_A": {
+      "n": 63,
+      "mean": 0.1905,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 2384,
+      "mean": 9.6816,
+      "median": 10.0,
+      "max": 19,
+      "loss_rate": {
+       "7": 0.795721,
+       "8": 0.723993,
+       "9": 0.639681,
+       "11": 0.438758,
+       "12": 0.329698
+      }
+     },
+     "switched_to_static": 2384
+    },
+    "12": {
+     "n": 1611,
+     "mean": 9.5574,
+     "median": 10,
+     "max": 19,
+     "loss_rate": {
+      "7": 0.827436,
+      "8": 0.783364,
+      "9": 0.71198,
+      "11": 0.461825,
+      "12": 0.299193
+     },
+     "known_in_A": {
+      "n": 30,
+      "mean": 0.1,
+      "median": 0.0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1581,
+      "mean": 9.7369,
+      "median": 10,
+      "max": 19,
+      "loss_rate": {
+       "7": 0.843137,
+       "8": 0.798229,
+       "9": 0.72549,
+       "11": 0.470588,
+       "12": 0.30487
+      }
+     },
+     "switched_to_static": 1581
+    },
+    "13": {
+     "n": 1031,
+     "mean": 9.6014,
+     "median": 10,
+     "max": 18,
+     "loss_rate": {
+      "7": 0.827352,
+      "8": 0.772066,
+      "9": 0.689622,
+      "11": 0.415131,
+      "12": 0.322017
+     },
+     "known_in_A": {
+      "n": 11,
+      "mean": 0.0909,
+      "median": 0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1020,
+      "mean": 9.7039,
+      "median": 10.0,
+      "max": 18,
+      "loss_rate": {
+       "7": 0.836275,
+       "8": 0.780392,
+       "9": 0.697059,
+       "11": 0.419608,
+       "12": 0.32549
+      }
+     },
+     "switched_to_static": 1020
+    },
+    "14": {
+     "n": 643,
+     "mean": 8.9362,
+     "median": 9,
+     "max": 18,
+     "loss_rate": {
+      "7": 0.749611,
+      "8": 0.66874,
+      "9": 0.576983,
+      "11": 0.343701,
+      "12": 0.206843
+     },
+     "known_in_A": {
+      "n": 6,
+      "mean": 0.0,
+      "median": 0.0,
+      "max": 0,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 637,
+      "mean": 9.0204,
+      "median": 9,
+      "max": 18,
+      "loss_rate": {
+       "7": 0.756672,
+       "8": 0.675039,
+       "9": 0.582418,
+       "11": 0.346939,
+       "12": 0.208791
+      }
+     },
+     "switched_to_static": 637
+    },
+    "15": {
+     "n": 351,
+     "mean": 12.151,
+     "median": 12,
+     "max": 17,
+     "loss_rate": {
+      "7": 0.994302,
+      "8": 0.991453,
+      "9": 0.965812,
+      "11": 0.774929,
+      "12": 0.603989
+     },
+     "known_in_A": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0,
+      "max": 0,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 350,
+      "mean": 12.1857,
+      "median": 12.0,
+      "max": 17,
+      "loss_rate": {
+       "7": 0.997143,
+       "8": 0.994286,
+       "9": 0.968571,
+       "11": 0.777143,
+       "12": 0.605714
+      }
+     },
+     "switched_to_static": 350
+    }
+   },
+   "hardest": [
+    {
+     "word": "watt",
+     "errors": 23,
+     "in_A": false
+    },
+    {
+     "word": "swap",
+     "errors": 22,
+     "in_A": false
+    },
+    {
+     "word": "whig",
+     "errors": 22,
+     "in_A": false
+    },
+    {
+     "word": "báj",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "jek",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "jer",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "jho",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "jod/jód",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "jíl",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "quasar",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "squat",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "squatt",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "taxa",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "teletext",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "afix",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "agama",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "anexe",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "aquapark",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "aquavit",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "axon",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "bixin",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "buxus",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "dioxid",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "elox",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "excerpce",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "exces",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "exegeze",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "exit",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "exot",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "exteriér",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "fixa",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "flexe",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "flox",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "fág",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "gag",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "gagát",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "hoax",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "infix",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "lexém",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "luxol",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "noxa",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "onyx",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "papája",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "paralaxa",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "sextet",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "shareware",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "styx",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "telex",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "textilie",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "textém",
+     "errors": 20,
+     "in_A": false
+    }
+   ],
+   "hardest_unknown": [
+    {
+     "word": "watt",
+     "errors": 23
+    },
+    {
+     "word": "swap",
+     "errors": 22
+    },
+    {
+     "word": "whig",
+     "errors": 22
+    },
+    {
+     "word": "báj",
+     "errors": 21
+    },
+    {
+     "word": "jek",
+     "errors": 21
+    },
+    {
+     "word": "jer",
+     "errors": 21
+    },
+    {
+     "word": "jho",
+     "errors": 21
+    },
+    {
+     "word": "jod/jód",
+     "errors": 21
+    },
+    {
+     "word": "jíl",
+     "errors": 21
+    },
+    {
+     "word": "quasar",
+     "errors": 21
+    },
+    {
+     "word": "squat",
+     "errors": 21
+    },
+    {
+     "word": "squatt",
+     "errors": 21
+    },
+    {
+     "word": "taxa",
+     "errors": 21
+    },
+    {
+     "word": "teletext",
+     "errors": 21
+    },
+    {
+     "word": "afix",
+     "errors": 20
+    },
+    {
+     "word": "agama",
+     "errors": 20
+    },
+    {
+     "word": "anexe",
+     "errors": 20
+    },
+    {
+     "word": "aquapark",
+     "errors": 20
+    },
+    {
+     "word": "aquavit",
+     "errors": 20
+    },
+    {
+     "word": "axon",
+     "errors": 20
+    },
+    {
+     "word": "bixin",
+     "errors": 20
+    },
+    {
+     "word": "buxus",
+     "errors": 20
+    },
+    {
+     "word": "dioxid",
+     "errors": 20
+    },
+    {
+     "word": "elox",
+     "errors": 20
+    },
+    {
+     "word": "excerpce",
+     "errors": 20
+    },
+    {
+     "word": "exces",
+     "errors": 20
+    },
+    {
+     "word": "exegeze",
+     "errors": 20
+    },
+    {
+     "word": "exit",
+     "errors": 20
+    },
+    {
+     "word": "exot",
+     "errors": 20
+    },
+    {
+     "word": "exteriér",
+     "errors": 20
+    },
+    {
+     "word": "fixa",
+     "errors": 20
+    },
+    {
+     "word": "flexe",
+     "errors": 20
+    },
+    {
+     "word": "flox",
+     "errors": 20
+    },
+    {
+     "word": "fág",
+     "errors": 20
+    },
+    {
+     "word": "gag",
+     "errors": 20
+    },
+    {
+     "word": "gagát",
+     "errors": 20
+    },
+    {
+     "word": "hoax",
+     "errors": 20
+    },
+    {
+     "word": "infix",
+     "errors": 20
+    },
+    {
+     "word": "lexém",
+     "errors": 20
+    },
+    {
+     "word": "luxol",
+     "errors": 20
+    },
+    {
+     "word": "noxa",
+     "errors": 20
+    },
+    {
+     "word": "onyx",
+     "errors": 20
+    },
+    {
+     "word": "papája",
+     "errors": 20
+    },
+    {
+     "word": "paralaxa",
+     "errors": 20
+    },
+    {
+     "word": "sextet",
+     "errors": 20
+    },
+    {
+     "word": "shareware",
+     "errors": 20
+    },
+    {
+     "word": "styx",
+     "errors": 20
+    },
+    {
+     "word": "telex",
+     "errors": 20
+    },
+    {
+     "word": "textilie",
+     "errors": 20
+    },
+    {
+     "word": "textém",
+     "errors": 20
+    }
+   ],
+   "A": "common_hunspell",
+   "B": "hunspell_nouns",
+   "rules": "diakritika=merged,ch=two",
+   "fallback": "static",
+   "runtime_s": 0.58
+  },
+  {
+   "overall": {
+    "n": 30473,
+    "mean": 9.0347,
+    "median": 9,
+    "max": 23,
+    "loss_rate": {
+     "7": 0.711548,
+     "8": 0.648541,
+     "9": 0.573196,
+     "11": 0.408526,
+     "12": 0.322449
+    }
+   },
+   "known_in_A": {
+    "n": 4333,
+    "mean": 2.0817,
+    "median": 2,
+    "max": 12,
+    "loss_rate": {
+     "7": 0.021694,
+     "8": 0.008539,
+     "9": 0.003231,
+     "11": 0.000462,
+     "12": 0.000231
+    }
+   },
+   "unknown_in_A": {
+    "n": 26140,
+    "mean": 10.1873,
+    "median": 10.0,
+    "max": 23,
+    "loss_rate": {
+     "7": 0.825899,
+     "8": 0.754629,
+     "9": 0.667674,
+     "11": 0.476167,
+     "12": 0.375861
+    }
+   },
+   "by_length": {
+    "2": {
+     "n": 9,
+     "mean": 1.5556,
+     "median": 1,
+     "max": 4,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 8,
+      "mean": 1.25,
+      "median": 1.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1,
+      "mean": 4.0,
+      "median": 4,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "switched_to_static": 1
+    },
+    "3": {
+     "n": 321,
+     "mean": 7.7165,
+     "median": 7,
+     "max": 21,
+     "loss_rate": {
+      "7": 0.510903,
+      "8": 0.404984,
+      "9": 0.333333,
+      "11": 0.264798,
+      "12": 0.205607
+     },
+     "known_in_A": {
+      "n": 198,
+      "mean": 4.9646,
+      "median": 5.0,
+      "max": 12,
+      "loss_rate": {
+       "7": 0.277778,
+       "8": 0.151515,
+       "9": 0.065657,
+       "11": 0.010101,
+       "12": 0.005051
+      }
+     },
+     "unknown_in_A": {
+      "n": 123,
+      "mean": 12.1463,
+      "median": 12,
+      "max": 21,
+      "loss_rate": {
+       "7": 0.886179,
+       "8": 0.813008,
+       "9": 0.764228,
+       "11": 0.674797,
+       "12": 0.528455
+      }
+     },
+     "switched_to_static": 120
+    },
+    "4": {
+     "n": 1133,
+     "mean": 8.1403,
+     "median": 7,
+     "max": 23,
+     "loss_rate": {
+      "7": 0.502207,
+      "8": 0.444837,
+      "9": 0.40865,
+      "11": 0.344219,
+      "12": 0.298323
+     },
+     "known_in_A": {
+      "n": 531,
+      "mean": 3.7081,
+      "median": 4,
+      "max": 9,
+      "loss_rate": {
+       "7": 0.062147,
+       "8": 0.013183,
+       "9": 0.001883,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 602,
+      "mean": 12.0498,
+      "median": 12.0,
+      "max": 23,
+      "loss_rate": {
+       "7": 0.890365,
+       "8": 0.825581,
+       "9": 0.767442,
+       "11": 0.647841,
+       "12": 0.561462
+      }
+     },
+     "switched_to_static": 598
+    },
+    "5": {
+     "n": 2597,
+     "mean": 8.4035,
+     "median": 8,
+     "max": 21,
+     "loss_rate": {
+      "7": 0.562572,
+      "8": 0.51752,
+      "9": 0.468233,
+      "11": 0.376588,
+      "12": 0.32576
+     },
+     "known_in_A": {
+      "n": 893,
+      "mean": 2.8578,
+      "median": 3,
+      "max": 7,
+      "loss_rate": {
+       "7": 0.006719,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1704,
+      "mean": 11.3099,
+      "median": 11.0,
+      "max": 21,
+      "loss_rate": {
+       "7": 0.853873,
+       "8": 0.788732,
+       "9": 0.713615,
+       "11": 0.573944,
+       "12": 0.496479
+      }
+     },
+     "switched_to_static": 1699
+    },
+    "6": {
+     "n": 3540,
+     "mean": 8.6376,
+     "median": 9.0,
+     "max": 21,
+     "loss_rate": {
+      "7": 0.639831,
+      "8": 0.585311,
+      "9": 0.532486,
+      "11": 0.408757,
+      "12": 0.334181
+     },
+     "known_in_A": {
+      "n": 860,
+      "mean": 1.957,
+      "median": 2.0,
+      "max": 5,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 2680,
+      "mean": 10.7813,
+      "median": 11.0,
+      "max": 21,
+      "loss_rate": {
+       "7": 0.845149,
+       "8": 0.773134,
+       "9": 0.703358,
+       "11": 0.539925,
+       "12": 0.441418
+      }
+     },
+     "switched_to_static": 2675
+    },
+    "7": {
+     "n": 4511,
+     "mean": 8.9896,
+     "median": 10,
+     "max": 20,
+     "loss_rate": {
+      "7": 0.692086,
+      "8": 0.638661,
+      "9": 0.573265,
+      "11": 0.420306,
+      "12": 0.340723
+     },
+     "known_in_A": {
+      "n": 762,
+      "mean": 1.437,
+      "median": 1.0,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 3749,
+      "mean": 10.5247,
+      "median": 11,
+      "max": 20,
+      "loss_rate": {
+       "7": 0.832755,
+       "8": 0.768472,
+       "9": 0.689784,
+       "11": 0.505735,
+       "12": 0.409976
+      }
+     },
+     "switched_to_static": 3747
+    },
+    "8": {
+     "n": 4790,
+     "mean": 9.0714,
+     "median": 9.0,
+     "max": 21,
+     "loss_rate": {
+      "7": 0.737161,
+      "8": 0.669102,
+      "9": 0.574322,
+      "11": 0.401879,
+      "12": 0.318789
+     },
+     "known_in_A": {
+      "n": 506,
+      "mean": 0.9071,
+      "median": 1.0,
+      "max": 4,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 4284,
+      "mean": 10.0357,
+      "median": 10.0,
+      "max": 21,
+      "loss_rate": {
+       "7": 0.82423,
+       "8": 0.748133,
+       "9": 0.642157,
+       "11": 0.449346,
+       "12": 0.356443
+      }
+     },
+     "switched_to_static": 4283
+    },
+    "9": {
+     "n": 4224,
+     "mean": 9.2505,
+     "median": 9.0,
+     "max": 20,
+     "loss_rate": {
+      "7": 0.752131,
+      "8": 0.674716,
+      "9": 0.584991,
+      "11": 0.411458,
+      "12": 0.324337
+     },
+     "known_in_A": {
+      "n": 298,
+      "mean": 0.6074,
+      "median": 0.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 3926,
+      "mean": 9.9065,
+      "median": 10.0,
+      "max": 20,
+      "loss_rate": {
+       "7": 0.809221,
+       "8": 0.72593,
+       "9": 0.629394,
+       "11": 0.44269,
+       "12": 0.348956
+      }
+     },
+     "switched_to_static": 3925
+    },
+    "10": {
+     "n": 3265,
+     "mean": 9.1087,
+     "median": 9,
+     "max": 19,
+     "loss_rate": {
+      "7": 0.758652,
+      "8": 0.678407,
+      "9": 0.582848,
+      "11": 0.39173,
+      "12": 0.309035
+     },
+     "known_in_A": {
+      "n": 166,
+      "mean": 0.4337,
+      "median": 0.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 3099,
+      "mean": 9.5734,
+      "median": 10,
+      "max": 19,
+      "loss_rate": {
+       "7": 0.79929,
+       "8": 0.714747,
+       "9": 0.614069,
+       "11": 0.412714,
+       "12": 0.325589
+      }
+     },
+     "switched_to_static": 3099
+    },
+    "11": {
+     "n": 2447,
+     "mean": 9.4393,
+     "median": 10,
+     "max": 19,
+     "loss_rate": {
+      "7": 0.778504,
+      "8": 0.706988,
+      "9": 0.62076,
+      "11": 0.426645,
+      "12": 0.322436
+     },
+     "known_in_A": {
+      "n": 63,
+      "mean": 0.1905,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 2384,
+      "mean": 9.6837,
+      "median": 10.0,
+      "max": 19,
+      "loss_rate": {
+       "7": 0.799077,
+       "8": 0.725671,
+       "9": 0.637164,
+       "11": 0.437919,
+       "12": 0.330956
+      }
+     },
+     "switched_to_static": 2384
+    },
+    "12": {
+     "n": 1611,
+     "mean": 9.5568,
+     "median": 10,
+     "max": 19,
+     "loss_rate": {
+      "7": 0.826816,
+      "8": 0.781502,
+      "9": 0.712601,
+      "11": 0.463066,
+      "12": 0.300435
+     },
+     "known_in_A": {
+      "n": 30,
+      "mean": 0.1,
+      "median": 0.0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1581,
+      "mean": 9.7362,
+      "median": 10,
+      "max": 19,
+      "loss_rate": {
+       "7": 0.842505,
+       "8": 0.796331,
+       "9": 0.726123,
+       "11": 0.471853,
+       "12": 0.306135
+      }
+     },
+     "switched_to_static": 1581
+    },
+    "13": {
+     "n": 1031,
+     "mean": 9.58,
+     "median": 10,
+     "max": 18,
+     "loss_rate": {
+      "7": 0.823472,
+      "8": 0.771096,
+      "9": 0.686712,
+      "11": 0.415131,
+      "12": 0.322017
+     },
+     "known_in_A": {
+      "n": 11,
+      "mean": 0.0909,
+      "median": 0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 1020,
+      "mean": 9.6824,
+      "median": 10.0,
+      "max": 18,
+      "loss_rate": {
+       "7": 0.832353,
+       "8": 0.779412,
+       "9": 0.694118,
+       "11": 0.419608,
+       "12": 0.32549
+      }
+     },
+     "switched_to_static": 1020
+    },
+    "14": {
+     "n": 643,
+     "mean": 8.9362,
+     "median": 9,
+     "max": 18,
+     "loss_rate": {
+      "7": 0.749611,
+      "8": 0.66874,
+      "9": 0.576983,
+      "11": 0.343701,
+      "12": 0.206843
+     },
+     "known_in_A": {
+      "n": 6,
+      "mean": 0.0,
+      "median": 0.0,
+      "max": 0,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 637,
+      "mean": 9.0204,
+      "median": 9,
+      "max": 18,
+      "loss_rate": {
+       "7": 0.756672,
+       "8": 0.675039,
+       "9": 0.582418,
+       "11": 0.346939,
+       "12": 0.208791
+      }
+     },
+     "switched_to_static": 637
+    },
+    "15": {
+     "n": 351,
+     "mean": 12.151,
+     "median": 12,
+     "max": 17,
+     "loss_rate": {
+      "7": 0.994302,
+      "8": 0.991453,
+      "9": 0.965812,
+      "11": 0.774929,
+      "12": 0.603989
+     },
+     "known_in_A": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0,
+      "max": 0,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 350,
+      "mean": 12.1857,
+      "median": 12.0,
+      "max": 17,
+      "loss_rate": {
+       "7": 0.997143,
+       "8": 0.994286,
+       "9": 0.968571,
+       "11": 0.777143,
+       "12": 0.605714
+      }
+     },
+     "switched_to_static": 350
+    }
+   },
+   "hardest": [
+    {
+     "word": "watt",
+     "errors": 23,
+     "in_A": false
+    },
+    {
+     "word": "swap",
+     "errors": 22,
+     "in_A": false
+    },
+    {
+     "word": "whig",
+     "errors": 22,
+     "in_A": false
+    },
+    {
+     "word": "báj",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "jho",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "jod/jód",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "jíl",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "quasar",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "squat",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "squatt",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "taxa",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "teletext",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "afix",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "agama",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "anexe",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "aquapark",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "aquavit",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "axon",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "bixin",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "dioxid",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "elox",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "excerpce",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "exces",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "exegeze",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "exot",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "exteriér",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "fixa",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "flexe",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "flox",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "fág",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "gagát",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "hoax",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "infix",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "lexém",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "luxol",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "noxa",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "onyx",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "papája",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "paralaxa",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "sextet",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "shareware",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "styx",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "telex",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "textilie",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "textém",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "waltz",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "xenon",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "xerox",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "agora",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "alej",
+     "errors": 19,
+     "in_A": false
+    }
+   ],
+   "hardest_unknown": [
+    {
+     "word": "watt",
+     "errors": 23
+    },
+    {
+     "word": "swap",
+     "errors": 22
+    },
+    {
+     "word": "whig",
+     "errors": 22
+    },
+    {
+     "word": "báj",
+     "errors": 21
+    },
+    {
+     "word": "jho",
+     "errors": 21
+    },
+    {
+     "word": "jod/jód",
+     "errors": 21
+    },
+    {
+     "word": "jíl",
+     "errors": 21
+    },
+    {
+     "word": "quasar",
+     "errors": 21
+    },
+    {
+     "word": "squat",
+     "errors": 21
+    },
+    {
+     "word": "squatt",
+     "errors": 21
+    },
+    {
+     "word": "taxa",
+     "errors": 21
+    },
+    {
+     "word": "teletext",
+     "errors": 21
+    },
+    {
+     "word": "afix",
+     "errors": 20
+    },
+    {
+     "word": "agama",
+     "errors": 20
+    },
+    {
+     "word": "anexe",
+     "errors": 20
+    },
+    {
+     "word": "aquapark",
+     "errors": 20
+    },
+    {
+     "word": "aquavit",
+     "errors": 20
+    },
+    {
+     "word": "axon",
+     "errors": 20
+    },
+    {
+     "word": "bixin",
+     "errors": 20
+    },
+    {
+     "word": "dioxid",
+     "errors": 20
+    },
+    {
+     "word": "elox",
+     "errors": 20
+    },
+    {
+     "word": "excerpce",
+     "errors": 20
+    },
+    {
+     "word": "exces",
+     "errors": 20
+    },
+    {
+     "word": "exegeze",
+     "errors": 20
+    },
+    {
+     "word": "exot",
+     "errors": 20
+    },
+    {
+     "word": "exteriér",
+     "errors": 20
+    },
+    {
+     "word": "fixa",
+     "errors": 20
+    },
+    {
+     "word": "flexe",
+     "errors": 20
+    },
+    {
+     "word": "flox",
+     "errors": 20
+    },
+    {
+     "word": "fág",
+     "errors": 20
+    },
+    {
+     "word": "gagát",
+     "errors": 20
+    },
+    {
+     "word": "hoax",
+     "errors": 20
+    },
+    {
+     "word": "infix",
+     "errors": 20
+    },
+    {
+     "word": "lexém",
+     "errors": 20
+    },
+    {
+     "word": "luxol",
+     "errors": 20
+    },
+    {
+     "word": "noxa",
+     "errors": 20
+    },
+    {
+     "word": "onyx",
+     "errors": 20
+    },
+    {
+     "word": "papája",
+     "errors": 20
+    },
+    {
+     "word": "paralaxa",
+     "errors": 20
+    },
+    {
+     "word": "sextet",
+     "errors": 20
+    },
+    {
+     "word": "shareware",
+     "errors": 20
+    },
+    {
+     "word": "styx",
+     "errors": 20
+    },
+    {
+     "word": "telex",
+     "errors": 20
+    },
+    {
+     "word": "textilie",
+     "errors": 20
+    },
+    {
+     "word": "textém",
+     "errors": 20
+    },
+    {
+     "word": "waltz",
+     "errors": 20
+    },
+    {
+     "word": "xenon",
+     "errors": 20
+    },
+    {
+     "word": "xerox",
+     "errors": 20
+    },
+    {
+     "word": "agora",
+     "errors": 19
+    },
+    {
+     "word": "alej",
+     "errors": 19
+    }
+   ],
+   "A": "common_hunspell",
+   "B": "hunspell_nouns",
+   "rules": "diakritika=merged,ch=two",
+   "fallback": "pattern",
+   "runtime_s": 54.39
+  },
+  {
+   "overall": {
+    "n": 4333,
+    "mean": 2.7371,
+    "median": 2,
+    "max": 14,
+    "loss_rate": {
+     "7": 0.048696,
+     "8": 0.024463,
+     "9": 0.01177,
+     "11": 0.002308,
+     "12": 0.000692
+    }
+   },
+   "known_in_A": {
+    "n": 4333,
+    "mean": 2.7371,
+    "median": 2,
+    "max": 14,
+    "loss_rate": {
+     "7": 0.048696,
+     "8": 0.024463,
+     "9": 0.01177,
+     "11": 0.002308,
+     "12": 0.000692
+    }
+   },
+   "unknown_in_A": {
+    "n": 0
+   },
+   "by_length": {
+    "2": {
+     "n": 8,
+     "mean": 1.5,
+     "median": 1.5,
+     "max": 3,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 8,
+      "mean": 1.5,
+      "median": 1.5,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "3": {
+     "n": 198,
+     "mean": 5.6818,
+     "median": 6.0,
+     "max": 14,
+     "loss_rate": {
+      "7": 0.378788,
+      "8": 0.262626,
+      "9": 0.166667,
+      "11": 0.040404,
+      "12": 0.015152
+     },
+     "known_in_A": {
+      "n": 198,
+      "mean": 5.6818,
+      "median": 6.0,
+      "max": 14,
+      "loss_rate": {
+       "7": 0.378788,
+       "8": 0.262626,
+       "9": 0.166667,
+       "11": 0.040404,
+       "12": 0.015152
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "4": {
+     "n": 531,
+     "mean": 4.3804,
+     "median": 4,
+     "max": 11,
+     "loss_rate": {
+      "7": 0.161959,
+      "8": 0.065913,
+      "9": 0.022599,
+      "11": 0.001883,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 531,
+      "mean": 4.3804,
+      "median": 4,
+      "max": 11,
+      "loss_rate": {
+       "7": 0.161959,
+       "8": 0.065913,
+       "9": 0.022599,
+       "11": 0.001883,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "5": {
+     "n": 893,
+     "mean": 3.6249,
+     "median": 4,
+     "max": 11,
+     "loss_rate": {
+      "7": 0.052632,
+      "8": 0.020157,
+      "9": 0.006719,
+      "11": 0.00112,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 893,
+      "mean": 3.6249,
+      "median": 4,
+      "max": 11,
+      "loss_rate": {
+       "7": 0.052632,
+       "8": 0.020157,
+       "9": 0.006719,
+       "11": 0.00112,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "6": {
+     "n": 860,
+     "mean": 2.6465,
+     "median": 3.0,
+     "max": 7,
+     "loss_rate": {
+      "7": 0.001163,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 860,
+      "mean": 2.6465,
+      "median": 3.0,
+      "max": 7,
+      "loss_rate": {
+       "7": 0.001163,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "7": {
+     "n": 762,
+     "mean": 2.1273,
+     "median": 2.0,
+     "max": 8,
+     "loss_rate": {
+      "7": 0.002625,
+      "8": 0.001312,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 762,
+      "mean": 2.1273,
+      "median": 2.0,
+      "max": 8,
+      "loss_rate": {
+       "7": 0.002625,
+       "8": 0.001312,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "8": {
+     "n": 506,
+     "mean": 1.5257,
+     "median": 1.0,
+     "max": 5,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 506,
+      "mean": 1.5257,
+      "median": 1.0,
+      "max": 5,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "9": {
+     "n": 298,
+     "mean": 1.0738,
+     "median": 1.0,
+     "max": 3,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 298,
+      "mean": 1.0738,
+      "median": 1.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "10": {
+     "n": 166,
+     "mean": 0.7108,
+     "median": 1.0,
+     "max": 3,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 166,
+      "mean": 0.7108,
+      "median": 1.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "11": {
+     "n": 63,
+     "mean": 0.4921,
+     "median": 0,
+     "max": 2,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 63,
+      "mean": 0.4921,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "12": {
+     "n": 30,
+     "mean": 0.5667,
+     "median": 0.5,
+     "max": 2,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 30,
+      "mean": 0.5667,
+      "median": 0.5,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "13": {
+     "n": 11,
+     "mean": 0.3636,
+     "median": 0,
+     "max": 2,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 11,
+      "mean": 0.3636,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "14": {
+     "n": 6,
+     "mean": 0.1667,
+     "median": 0.0,
+     "max": 1,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 6,
+      "mean": 0.1667,
+      "median": 0.0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "15": {
+     "n": 1,
+     "mean": 0.0,
+     "median": 0,
+     "max": 0,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0,
+      "max": 0,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    }
+   },
+   "hardest": [
+    {
+     "word": "tep",
+     "errors": 14,
+     "in_A": true
+    },
+    {
+     "word": "liz",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "věk",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "fax",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "gen",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "jev",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "mix",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "typ",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "tíha",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "výzva",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "fet",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "fix",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "jih",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "lux",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "osoba",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "puk",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "tým",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "vtip",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "yin",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "blb",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "dým",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "fén",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "hana",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "jizva",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "kit",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "kryt",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "let",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "lup",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "maso",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "mela",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "mys",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "mág",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "mříž",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "pin",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "pizza",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "pluh",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "plus",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "pud",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "punk",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "pyl",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "pýcha",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "sex",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "síť",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "věž",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "wan",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "zip",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "zub",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "zvyk",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "číča",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "šup/sup",
+     "errors": 9,
+     "in_A": true
+    }
+   ],
+   "hardest_unknown": [],
+   "A": "hunspell_nouns",
+   "B": "common_hunspell",
+   "rules": "diakritika=merged,ch=two",
+   "fallback": "static",
+   "runtime_s": 0.69
+  },
+  {
+   "overall": {
+    "n": 4333,
+    "mean": 2.7371,
+    "median": 2,
+    "max": 14,
+    "loss_rate": {
+     "7": 0.048696,
+     "8": 0.024463,
+     "9": 0.01177,
+     "11": 0.002308,
+     "12": 0.000692
+    }
+   },
+   "known_in_A": {
+    "n": 4333,
+    "mean": 2.7371,
+    "median": 2,
+    "max": 14,
+    "loss_rate": {
+     "7": 0.048696,
+     "8": 0.024463,
+     "9": 0.01177,
+     "11": 0.002308,
+     "12": 0.000692
+    }
+   },
+   "unknown_in_A": {
+    "n": 0
+   },
+   "by_length": {
+    "2": {
+     "n": 8,
+     "mean": 1.5,
+     "median": 1.5,
+     "max": 3,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 8,
+      "mean": 1.5,
+      "median": 1.5,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "3": {
+     "n": 198,
+     "mean": 5.6818,
+     "median": 6.0,
+     "max": 14,
+     "loss_rate": {
+      "7": 0.378788,
+      "8": 0.262626,
+      "9": 0.166667,
+      "11": 0.040404,
+      "12": 0.015152
+     },
+     "known_in_A": {
+      "n": 198,
+      "mean": 5.6818,
+      "median": 6.0,
+      "max": 14,
+      "loss_rate": {
+       "7": 0.378788,
+       "8": 0.262626,
+       "9": 0.166667,
+       "11": 0.040404,
+       "12": 0.015152
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "4": {
+     "n": 531,
+     "mean": 4.3804,
+     "median": 4,
+     "max": 11,
+     "loss_rate": {
+      "7": 0.161959,
+      "8": 0.065913,
+      "9": 0.022599,
+      "11": 0.001883,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 531,
+      "mean": 4.3804,
+      "median": 4,
+      "max": 11,
+      "loss_rate": {
+       "7": 0.161959,
+       "8": 0.065913,
+       "9": 0.022599,
+       "11": 0.001883,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "5": {
+     "n": 893,
+     "mean": 3.6249,
+     "median": 4,
+     "max": 11,
+     "loss_rate": {
+      "7": 0.052632,
+      "8": 0.020157,
+      "9": 0.006719,
+      "11": 0.00112,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 893,
+      "mean": 3.6249,
+      "median": 4,
+      "max": 11,
+      "loss_rate": {
+       "7": 0.052632,
+       "8": 0.020157,
+       "9": 0.006719,
+       "11": 0.00112,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "6": {
+     "n": 860,
+     "mean": 2.6465,
+     "median": 3.0,
+     "max": 7,
+     "loss_rate": {
+      "7": 0.001163,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 860,
+      "mean": 2.6465,
+      "median": 3.0,
+      "max": 7,
+      "loss_rate": {
+       "7": 0.001163,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "7": {
+     "n": 762,
+     "mean": 2.1273,
+     "median": 2.0,
+     "max": 8,
+     "loss_rate": {
+      "7": 0.002625,
+      "8": 0.001312,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 762,
+      "mean": 2.1273,
+      "median": 2.0,
+      "max": 8,
+      "loss_rate": {
+       "7": 0.002625,
+       "8": 0.001312,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "8": {
+     "n": 506,
+     "mean": 1.5257,
+     "median": 1.0,
+     "max": 5,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 506,
+      "mean": 1.5257,
+      "median": 1.0,
+      "max": 5,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "9": {
+     "n": 298,
+     "mean": 1.0738,
+     "median": 1.0,
+     "max": 3,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 298,
+      "mean": 1.0738,
+      "median": 1.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "10": {
+     "n": 166,
+     "mean": 0.7108,
+     "median": 1.0,
+     "max": 3,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 166,
+      "mean": 0.7108,
+      "median": 1.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "11": {
+     "n": 63,
+     "mean": 0.4921,
+     "median": 0,
+     "max": 2,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 63,
+      "mean": 0.4921,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "12": {
+     "n": 30,
+     "mean": 0.5667,
+     "median": 0.5,
+     "max": 2,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 30,
+      "mean": 0.5667,
+      "median": 0.5,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "13": {
+     "n": 11,
+     "mean": 0.3636,
+     "median": 0,
+     "max": 2,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 11,
+      "mean": 0.3636,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "14": {
+     "n": 6,
+     "mean": 0.1667,
+     "median": 0.0,
+     "max": 1,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 6,
+      "mean": 0.1667,
+      "median": 0.0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    },
+    "15": {
+     "n": 1,
+     "mean": 0.0,
+     "median": 0,
+     "max": 0,
+     "loss_rate": {
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0,
+      "max": 0,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 0
+     },
+     "switched_to_static": 0
+    }
+   },
+   "hardest": [
+    {
+     "word": "tep",
+     "errors": 14,
+     "in_A": true
+    },
+    {
+     "word": "liz",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "věk",
+     "errors": 12,
+     "in_A": true
+    },
+    {
+     "word": "fax",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "gen",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "jev",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "mix",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "typ",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "tíha",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "výzva",
+     "errors": 11,
+     "in_A": true
+    },
+    {
+     "word": "fet",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "fix",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "jih",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "lux",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "osoba",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "puk",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "tým",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "vtip",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "yin",
+     "errors": 10,
+     "in_A": true
+    },
+    {
+     "word": "blb",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "dým",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "fén",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "hana",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "jizva",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "kit",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "kryt",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "let",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "lup",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "maso",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "mela",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "mys",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "mág",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "mříž",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "pin",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "pizza",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "pluh",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "plus",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "pud",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "punk",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "pyl",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "pýcha",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "sex",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "síť",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "věž",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "wan",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "zip",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "zub",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "zvyk",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "číča",
+     "errors": 9,
+     "in_A": true
+    },
+    {
+     "word": "šup/sup",
+     "errors": 9,
+     "in_A": true
+    }
+   ],
+   "hardest_unknown": [],
+   "A": "hunspell_nouns",
+   "B": "common_hunspell",
+   "rules": "diakritika=merged,ch=two",
+   "fallback": "pattern",
+   "runtime_s": 0.71
+  },
+  {
+   "overall": {
+    "n": 23051,
+    "mean": 2.8759,
+    "median": 2,
+    "max": 22,
+    "loss_rate": {
+     "7": 0.116785,
+     "8": 0.099215,
+     "9": 0.085766,
+     "11": 0.064292,
+     "12": 0.053317
+    }
+   },
+   "known_in_A": {
+    "n": 20367,
+    "mean": 1.8265,
+    "median": 1,
+    "max": 14,
+    "loss_rate": {
+     "7": 0.020131,
+     "8": 0.008985,
+     "9": 0.00383,
+     "11": 0.000589,
+     "12": 0.000196
+    }
+   },
+   "unknown_in_A": {
+    "n": 2684,
+    "mean": 10.839,
+    "median": 11.0,
+    "max": 22,
+    "loss_rate": {
+     "7": 0.850224,
+     "8": 0.783905,
+     "9": 0.707526,
+     "11": 0.54769,
+     "12": 0.456408
+    }
+   },
+   "by_length": {
+    "2": {
+     "n": 8,
+     "mean": 5.875,
+     "median": 1.5,
+     "max": 22,
+     "loss_rate": {
+      "7": 0.25,
+      "8": 0.25,
+      "9": 0.25,
+      "11": 0.25,
+      "12": 0.25
+     },
+     "known_in_A": {
+      "n": 6,
+      "mean": 1.1667,
+      "median": 1.0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 2,
+      "mean": 20.0,
+      "median": 20.0,
+      "max": 22,
+      "loss_rate": {
+       "7": 1.0,
+       "8": 1.0,
+       "9": 1.0,
+       "11": 1.0,
+       "12": 1.0
+      }
+     },
+     "switched_to_static": 2
+    },
+    "3": {
+     "n": 311,
+     "mean": 6.6752,
+     "median": 6,
+     "max": 20,
+     "loss_rate": {
+      "7": 0.450161,
+      "8": 0.334405,
+      "9": 0.241158,
+      "11": 0.131833,
+      "12": 0.102894
+     },
+     "known_in_A": {
+      "n": 270,
+      "mean": 5.6667,
+      "median": 6.0,
+      "max": 14,
+      "loss_rate": {
+       "7": 0.377778,
+       "8": 0.255556,
+       "9": 0.151852,
+       "11": 0.037037,
+       "12": 0.014815
+      }
+     },
+     "unknown_in_A": {
+      "n": 41,
+      "mean": 13.3171,
+      "median": 13,
+      "max": 20,
+      "loss_rate": {
+       "7": 0.926829,
+       "8": 0.853659,
+       "9": 0.829268,
+       "11": 0.756098,
+       "12": 0.682927
+      }
+     },
+     "switched_to_static": 41
+    },
+    "4": {
+     "n": 1084,
+     "mean": 5.6255,
+     "median": 5.0,
+     "max": 22,
+     "loss_rate": {
+      "7": 0.26845,
+      "8": 0.178044,
+      "9": 0.136531,
+      "11": 0.101476,
+      "12": 0.087638
+     },
+     "known_in_A": {
+      "n": 916,
+      "mean": 4.4148,
+      "median": 4.0,
+      "max": 11,
+      "loss_rate": {
+       "7": 0.15393,
+       "8": 0.062227,
+       "9": 0.021834,
+       "11": 0.001092,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 168,
+      "mean": 12.2262,
+      "median": 12.0,
+      "max": 22,
+      "loss_rate": {
+       "7": 0.892857,
+       "8": 0.809524,
+       "9": 0.761905,
+       "11": 0.64881,
+       "12": 0.565476
+      }
+     },
+     "switched_to_static": 166
+    },
+    "5": {
+     "n": 2313,
+     "mean": 5.0268,
+     "median": 4,
+     "max": 20,
+     "loss_rate": {
+      "7": 0.203199,
+      "8": 0.159965,
+      "9": 0.134025,
+      "11": 0.100735,
+      "12": 0.089062
+     },
+     "known_in_A": {
+      "n": 1940,
+      "mean": 3.7361,
+      "median": 4.0,
+      "max": 11,
+      "loss_rate": {
+       "7": 0.069072,
+       "8": 0.026289,
+       "9": 0.008763,
+       "11": 0.000515,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 373,
+      "mean": 11.7399,
+      "median": 12,
+      "max": 20,
+      "loss_rate": {
+       "7": 0.900804,
+       "8": 0.855228,
+       "9": 0.785523,
+       "11": 0.621984,
+       "12": 0.552279
+      }
+     },
+     "switched_to_static": 370
+    },
+    "6": {
+     "n": 3016,
+     "mean": 4.116,
+     "median": 3.0,
+     "max": 21,
+     "loss_rate": {
+      "7": 0.13992,
+      "8": 0.128316,
+      "9": 0.116711,
+      "11": 0.095822,
+      "12": 0.080902
+     },
+     "known_in_A": {
+      "n": 2543,
+      "mean": 2.7774,
+      "median": 3,
+      "max": 8,
+      "loss_rate": {
+       "7": 0.006292,
+       "8": 0.00118,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 473,
+      "mean": 11.3129,
+      "median": 12,
+      "max": 21,
+      "loss_rate": {
+       "7": 0.858351,
+       "8": 0.811839,
+       "9": 0.744186,
+       "11": 0.610994,
+       "12": 0.515856
+      }
+     },
+     "switched_to_static": 473
+    },
+    "7": {
+     "n": 3743,
+     "mean": 3.5236,
+     "median": 2,
+     "max": 20,
+     "loss_rate": {
+      "7": 0.135453,
+      "8": 0.119423,
+      "9": 0.107668,
+      "11": 0.079882,
+      "12": 0.063585
+     },
+     "known_in_A": {
+      "n": 3156,
+      "mean": 2.2338,
+      "median": 2.0,
+      "max": 8,
+      "loss_rate": {
+       "7": 0.00507,
+       "8": 0.000951,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 587,
+      "mean": 10.4583,
+      "median": 11,
+      "max": 20,
+      "loss_rate": {
+       "7": 0.836457,
+       "8": 0.756388,
+       "9": 0.686542,
+       "11": 0.50937,
+       "12": 0.405451
+      }
+     },
+     "switched_to_static": 585
+    },
+    "8": {
+     "n": 3613,
+     "mean": 2.6258,
+     "median": 2,
+     "max": 20,
+     "loss_rate": {
+      "7": 0.09881,
+      "8": 0.091614,
+      "9": 0.081373,
+      "11": 0.063382,
+      "12": 0.051758
+     },
+     "known_in_A": {
+      "n": 3188,
+      "mean": 1.5822,
+      "median": 1.0,
+      "max": 7,
+      "loss_rate": {
+       "7": 0.000314,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 425,
+      "mean": 10.4541,
+      "median": 11,
+      "max": 20,
+      "loss_rate": {
+       "7": 0.837647,
+       "8": 0.778824,
+       "9": 0.691765,
+       "11": 0.538824,
+       "12": 0.44
+      }
+     },
+     "switched_to_static": 425
+    },
+    "9": {
+     "n": 2967,
+     "mean": 1.9215,
+     "median": 1,
+     "max": 19,
+     "loss_rate": {
+      "7": 0.081564,
+      "8": 0.073812,
+      "9": 0.064375,
+      "11": 0.046175,
+      "12": 0.037074
+     },
+     "known_in_A": {
+      "n": 2678,
+      "mean": 1.022,
+      "median": 1.0,
+      "max": 5,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 289,
+      "mean": 10.2561,
+      "median": 10,
+      "max": 19,
+      "loss_rate": {
+       "7": 0.83737,
+       "8": 0.757785,
+       "9": 0.6609,
+       "11": 0.474048,
+       "12": 0.380623
+      }
+     },
+     "switched_to_static": 288
+    },
+    "10": {
+     "n": 2175,
+     "mean": 1.3577,
+     "median": 1,
+     "max": 17,
+     "loss_rate": {
+      "7": 0.06069,
+      "8": 0.055632,
+      "9": 0.049195,
+      "11": 0.035862,
+      "12": 0.028506
+     },
+     "known_in_A": {
+      "n": 2014,
+      "mean": 0.6629,
+      "median": 1.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 161,
+      "mean": 10.0497,
+      "median": 10,
+      "max": 17,
+      "loss_rate": {
+       "7": 0.819876,
+       "8": 0.751553,
+       "9": 0.664596,
+       "11": 0.484472,
+       "12": 0.385093
+      }
+     },
+     "switched_to_static": 161
+    },
+    "11": {
+     "n": 1598,
+     "mean": 0.9168,
+     "median": 0.0,
+     "max": 17,
+     "loss_rate": {
+      "7": 0.041302,
+      "8": 0.035044,
+      "9": 0.029412,
+      "11": 0.018773,
+      "12": 0.015019
+     },
+     "known_in_A": {
+      "n": 1518,
+      "mean": 0.4545,
+      "median": 0.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 80,
+      "mean": 9.6875,
+      "median": 9.0,
+      "max": 17,
+      "loss_rate": {
+       "7": 0.825,
+       "8": 0.7,
+       "9": 0.5875,
+       "11": 0.375,
+       "12": 0.3
+      }
+     },
+     "switched_to_static": 79
+    },
+    "12": {
+     "n": 981,
+     "mean": 0.6065,
+     "median": 0,
+     "max": 17,
+     "loss_rate": {
+      "7": 0.027523,
+      "8": 0.023445,
+      "9": 0.020387,
+      "11": 0.015291,
+      "12": 0.014271
+     },
+     "known_in_A": {
+      "n": 945,
+      "mean": 0.272,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 36,
+      "mean": 9.3889,
+      "median": 9.0,
+      "max": 17,
+      "loss_rate": {
+       "7": 0.75,
+       "8": 0.638889,
+       "9": 0.555556,
+       "11": 0.416667,
+       "12": 0.388889
+      }
+     },
+     "switched_to_static": 36
+    },
+    "13": {
+     "n": 647,
+     "mean": 0.5981,
+     "median": 0,
+     "max": 16,
+     "loss_rate": {
+      "7": 0.034003,
+      "8": 0.030912,
+      "9": 0.02473,
+      "11": 0.018547,
+      "12": 0.01391
+     },
+     "known_in_A": {
+      "n": 620,
+      "mean": 0.2,
+      "median": 0.0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 27,
+      "mean": 9.7407,
+      "median": 10,
+      "max": 16,
+      "loss_rate": {
+       "7": 0.814815,
+       "8": 0.740741,
+       "9": 0.592593,
+       "11": 0.444444,
+       "12": 0.333333
+      }
+     },
+     "switched_to_static": 27
+    },
+    "14": {
+     "n": 392,
+     "mean": 0.4337,
+     "median": 0.0,
+     "max": 13,
+     "loss_rate": {
+      "7": 0.020408,
+      "8": 0.020408,
+      "9": 0.020408,
+      "11": 0.017857,
+      "12": 0.015306
+     },
+     "known_in_A": {
+      "n": 378,
+      "mean": 0.1402,
+      "median": 0.0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 14,
+      "mean": 8.3571,
+      "median": 10.0,
+      "max": 13,
+      "loss_rate": {
+       "7": 0.571429,
+       "8": 0.571429,
+       "9": 0.571429,
+       "11": 0.5,
+       "12": 0.428571
+      }
+     },
+     "switched_to_static": 14
+    },
+    "15": {
+     "n": 203,
+     "mean": 0.4089,
+     "median": 0,
+     "max": 10,
+     "loss_rate": {
+      "7": 0.029557,
+      "8": 0.029557,
+      "9": 0.019704,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 195,
+      "mean": 0.0923,
+      "median": 0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 8,
+      "mean": 8.125,
+      "median": 8.5,
+      "max": 10,
+      "loss_rate": {
+       "7": 0.75,
+       "8": 0.75,
+       "9": 0.5,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "switched_to_static": 8
+    }
+   },
+   "hardest": [
+    {
+     "word": "ex",
+     "errors": 22,
+     "in_A": false
+    },
+    {
+     "word": "kiwi",
+     "errors": 22,
+     "in_A": false
+    },
+    {
+     "word": "jojo",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "ottawa",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "quebec",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "agáta",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "aqualung",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "erwin",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "jaffa",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "jana",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "java/jáva",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "míč",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "priwin",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "rwanda",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "taxi",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "twitter",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "unix",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "urquhart",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "wales",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "wettin",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "agfa",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "algol",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "amiga",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "cluj",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "dyje",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "děj",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "eiger",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "ghana",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "grada",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "haag",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "hnůj",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "hollywood",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "jamajka",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "jena",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "jessie",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "job",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "linux",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "líc",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "olga",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "oxford",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "rwanďanka",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "ráj",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "sajt",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "sloj",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "texas",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "tuzex",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "yang",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "agatha",
+     "errors": 18,
+     "in_A": false
+    },
+    {
+     "word": "aljaška",
+     "errors": 18,
+     "in_A": false
+    },
+    {
+     "word": "anthrax",
+     "errors": 18,
+     "in_A": false
+    }
+   ],
+   "hardest_unknown": [
+    {
+     "word": "ex",
+     "errors": 22
+    },
+    {
+     "word": "kiwi",
+     "errors": 22
+    },
+    {
+     "word": "jojo",
+     "errors": 21
+    },
+    {
+     "word": "ottawa",
+     "errors": 21
+    },
+    {
+     "word": "quebec",
+     "errors": 21
+    },
+    {
+     "word": "agáta",
+     "errors": 20
+    },
+    {
+     "word": "aqualung",
+     "errors": 20
+    },
+    {
+     "word": "erwin",
+     "errors": 20
+    },
+    {
+     "word": "jaffa",
+     "errors": 20
+    },
+    {
+     "word": "jana",
+     "errors": 20
+    },
+    {
+     "word": "java/jáva",
+     "errors": 20
+    },
+    {
+     "word": "míč",
+     "errors": 20
+    },
+    {
+     "word": "priwin",
+     "errors": 20
+    },
+    {
+     "word": "rwanda",
+     "errors": 20
+    },
+    {
+     "word": "taxi",
+     "errors": 20
+    },
+    {
+     "word": "twitter",
+     "errors": 20
+    },
+    {
+     "word": "unix",
+     "errors": 20
+    },
+    {
+     "word": "urquhart",
+     "errors": 20
+    },
+    {
+     "word": "wales",
+     "errors": 20
+    },
+    {
+     "word": "wettin",
+     "errors": 20
+    },
+    {
+     "word": "agfa",
+     "errors": 19
+    },
+    {
+     "word": "algol",
+     "errors": 19
+    },
+    {
+     "word": "amiga",
+     "errors": 19
+    },
+    {
+     "word": "cluj",
+     "errors": 19
+    },
+    {
+     "word": "dyje",
+     "errors": 19
+    },
+    {
+     "word": "děj",
+     "errors": 19
+    },
+    {
+     "word": "eiger",
+     "errors": 19
+    },
+    {
+     "word": "ghana",
+     "errors": 19
+    },
+    {
+     "word": "grada",
+     "errors": 19
+    },
+    {
+     "word": "haag",
+     "errors": 19
+    },
+    {
+     "word": "hnůj",
+     "errors": 19
+    },
+    {
+     "word": "hollywood",
+     "errors": 19
+    },
+    {
+     "word": "jamajka",
+     "errors": 19
+    },
+    {
+     "word": "jena",
+     "errors": 19
+    },
+    {
+     "word": "jessie",
+     "errors": 19
+    },
+    {
+     "word": "job",
+     "errors": 19
+    },
+    {
+     "word": "linux",
+     "errors": 19
+    },
+    {
+     "word": "líc",
+     "errors": 19
+    },
+    {
+     "word": "olga",
+     "errors": 19
+    },
+    {
+     "word": "oxford",
+     "errors": 19
+    },
+    {
+     "word": "rwanďanka",
+     "errors": 19
+    },
+    {
+     "word": "ráj",
+     "errors": 19
+    },
+    {
+     "word": "sajt",
+     "errors": 19
+    },
+    {
+     "word": "sloj",
+     "errors": 19
+    },
+    {
+     "word": "texas",
+     "errors": 19
+    },
+    {
+     "word": "tuzex",
+     "errors": 19
+    },
+    {
+     "word": "yang",
+     "errors": 19
+    },
+    {
+     "word": "agatha",
+     "errors": 18
+    },
+    {
+     "word": "aljaška",
+     "errors": 18
+    },
+    {
+     "word": "anthrax",
+     "errors": 18
+    }
+   ],
+   "A": "hunspell_nouns",
+   "B": "hrubos_nouns",
+   "rules": "diakritika=merged,ch=two",
+   "fallback": "static",
+   "runtime_s": 1.72
+  },
+  {
+   "overall": {
+    "n": 23051,
+    "mean": 2.8653,
+    "median": 2,
+    "max": 22,
+    "loss_rate": {
+     "7": 0.11557,
+     "8": 0.09826,
+     "9": 0.084769,
+     "11": 0.063338,
+     "12": 0.051755
+    }
+   },
+   "known_in_A": {
+    "n": 20367,
+    "mean": 1.8265,
+    "median": 1,
+    "max": 14,
+    "loss_rate": {
+     "7": 0.020131,
+     "8": 0.008985,
+     "9": 0.00383,
+     "11": 0.000589,
+     "12": 0.000196
+    }
+   },
+   "unknown_in_A": {
+    "n": 2684,
+    "mean": 10.7485,
+    "median": 11.0,
+    "max": 22,
+    "loss_rate": {
+     "7": 0.839791,
+     "8": 0.775708,
+     "9": 0.698957,
+     "11": 0.539493,
+     "12": 0.442996
+    }
+   },
+   "by_length": {
+    "2": {
+     "n": 8,
+     "mean": 5.875,
+     "median": 1.5,
+     "max": 22,
+     "loss_rate": {
+      "7": 0.25,
+      "8": 0.25,
+      "9": 0.25,
+      "11": 0.25,
+      "12": 0.25
+     },
+     "known_in_A": {
+      "n": 6,
+      "mean": 1.1667,
+      "median": 1.0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 2,
+      "mean": 20.0,
+      "median": 20.0,
+      "max": 22,
+      "loss_rate": {
+       "7": 1.0,
+       "8": 1.0,
+       "9": 1.0,
+       "11": 1.0,
+       "12": 1.0
+      }
+     },
+     "switched_to_static": 2
+    },
+    "3": {
+     "n": 311,
+     "mean": 6.6849,
+     "median": 6,
+     "max": 20,
+     "loss_rate": {
+      "7": 0.450161,
+      "8": 0.334405,
+      "9": 0.241158,
+      "11": 0.131833,
+      "12": 0.102894
+     },
+     "known_in_A": {
+      "n": 270,
+      "mean": 5.6667,
+      "median": 6.0,
+      "max": 14,
+      "loss_rate": {
+       "7": 0.377778,
+       "8": 0.255556,
+       "9": 0.151852,
+       "11": 0.037037,
+       "12": 0.014815
+      }
+     },
+     "unknown_in_A": {
+      "n": 41,
+      "mean": 13.3902,
+      "median": 14,
+      "max": 20,
+      "loss_rate": {
+       "7": 0.926829,
+       "8": 0.853659,
+       "9": 0.829268,
+       "11": 0.756098,
+       "12": 0.682927
+      }
+     },
+     "switched_to_static": 41
+    },
+    "4": {
+     "n": 1084,
+     "mean": 5.6172,
+     "median": 5.0,
+     "max": 22,
+     "loss_rate": {
+      "7": 0.269373,
+      "8": 0.179889,
+      "9": 0.136531,
+      "11": 0.102399,
+      "12": 0.087638
+     },
+     "known_in_A": {
+      "n": 916,
+      "mean": 4.4148,
+      "median": 4.0,
+      "max": 11,
+      "loss_rate": {
+       "7": 0.15393,
+       "8": 0.062227,
+       "9": 0.021834,
+       "11": 0.001092,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 168,
+      "mean": 12.1726,
+      "median": 12.0,
+      "max": 22,
+      "loss_rate": {
+       "7": 0.89881,
+       "8": 0.821429,
+       "9": 0.761905,
+       "11": 0.654762,
+       "12": 0.565476
+      }
+     },
+     "switched_to_static": 166
+    },
+    "5": {
+     "n": 2313,
+     "mean": 5.0238,
+     "median": 4,
+     "max": 20,
+     "loss_rate": {
+      "7": 0.203199,
+      "8": 0.159533,
+      "9": 0.132728,
+      "11": 0.1016,
+      "12": 0.087765
+     },
+     "known_in_A": {
+      "n": 1940,
+      "mean": 3.7361,
+      "median": 4.0,
+      "max": 11,
+      "loss_rate": {
+       "7": 0.069072,
+       "8": 0.026289,
+       "9": 0.008763,
+       "11": 0.000515,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 373,
+      "mean": 11.7212,
+      "median": 12,
+      "max": 20,
+      "loss_rate": {
+       "7": 0.900804,
+       "8": 0.852547,
+       "9": 0.77748,
+       "11": 0.627346,
+       "12": 0.544236
+      }
+     },
+     "switched_to_static": 370
+    },
+    "6": {
+     "n": 3016,
+     "mean": 4.1048,
+     "median": 3.0,
+     "max": 21,
+     "loss_rate": {
+      "7": 0.141578,
+      "8": 0.126989,
+      "9": 0.115716,
+      "11": 0.09118,
+      "12": 0.076923
+     },
+     "known_in_A": {
+      "n": 2543,
+      "mean": 2.7774,
+      "median": 3,
+      "max": 8,
+      "loss_rate": {
+       "7": 0.006292,
+       "8": 0.00118,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 473,
+      "mean": 11.241,
+      "median": 11,
+      "max": 21,
+      "loss_rate": {
+       "7": 0.868922,
+       "8": 0.803383,
+       "9": 0.737844,
+       "11": 0.581395,
+       "12": 0.490486
+      }
+     },
+     "switched_to_static": 473
+    },
+    "7": {
+     "n": 3743,
+     "mean": 3.5108,
+     "median": 2,
+     "max": 20,
+     "loss_rate": {
+      "7": 0.133316,
+      "8": 0.11969,
+      "9": 0.106866,
+      "11": 0.078814,
+      "12": 0.060914
+     },
+     "known_in_A": {
+      "n": 3156,
+      "mean": 2.2338,
+      "median": 2.0,
+      "max": 8,
+      "loss_rate": {
+       "7": 0.00507,
+       "8": 0.000951,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 587,
+      "mean": 10.3765,
+      "median": 11,
+      "max": 20,
+      "loss_rate": {
+       "7": 0.822828,
+       "8": 0.758092,
+       "9": 0.681431,
+       "11": 0.502555,
+       "12": 0.388416
+      }
+     },
+     "switched_to_static": 585
+    },
+    "8": {
+     "n": 3613,
+     "mean": 2.6122,
+     "median": 2,
+     "max": 20,
+     "loss_rate": {
+      "7": 0.095489,
+      "8": 0.088569,
+      "9": 0.079989,
+      "11": 0.063659,
+      "12": 0.050927
+     },
+     "known_in_A": {
+      "n": 3188,
+      "mean": 1.5822,
+      "median": 1.0,
+      "max": 7,
+      "loss_rate": {
+       "7": 0.000314,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 425,
+      "mean": 10.3388,
+      "median": 11,
+      "max": 20,
+      "loss_rate": {
+       "7": 0.809412,
+       "8": 0.752941,
+       "9": 0.68,
+       "11": 0.541176,
+       "12": 0.432941
+      }
+     },
+     "switched_to_static": 425
+    },
+    "9": {
+     "n": 2967,
+     "mean": 1.9137,
+     "median": 1,
+     "max": 19,
+     "loss_rate": {
+      "7": 0.081227,
+      "8": 0.073475,
+      "9": 0.064038,
+      "11": 0.045501,
+      "12": 0.036063
+     },
+     "known_in_A": {
+      "n": 2678,
+      "mean": 1.022,
+      "median": 1.0,
+      "max": 5,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 289,
+      "mean": 10.1765,
+      "median": 10,
+      "max": 19,
+      "loss_rate": {
+       "7": 0.83391,
+       "8": 0.754325,
+       "9": 0.657439,
+       "11": 0.467128,
+       "12": 0.370242
+      }
+     },
+     "switched_to_static": 288
+    },
+    "10": {
+     "n": 2175,
+     "mean": 1.3338,
+     "median": 1,
+     "max": 17,
+     "loss_rate": {
+      "7": 0.057471,
+      "8": 0.052874,
+      "9": 0.046897,
+      "11": 0.033563,
+      "12": 0.026667
+     },
+     "known_in_A": {
+      "n": 2014,
+      "mean": 0.6629,
+      "median": 1.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 161,
+      "mean": 9.7267,
+      "median": 10,
+      "max": 17,
+      "loss_rate": {
+       "7": 0.776398,
+       "8": 0.714286,
+       "9": 0.63354,
+       "11": 0.453416,
+       "12": 0.360248
+      }
+     },
+     "switched_to_static": 161
+    },
+    "11": {
+     "n": 1598,
+     "mean": 0.9074,
+     "median": 0.0,
+     "max": 17,
+     "loss_rate": {
+      "7": 0.038798,
+      "8": 0.033792,
+      "9": 0.02816,
+      "11": 0.018773,
+      "12": 0.015019
+     },
+     "known_in_A": {
+      "n": 1518,
+      "mean": 0.4545,
+      "median": 0.0,
+      "max": 3,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 80,
+      "mean": 9.5,
+      "median": 9.0,
+      "max": 17,
+      "loss_rate": {
+       "7": 0.775,
+       "8": 0.675,
+       "9": 0.5625,
+       "11": 0.375,
+       "12": 0.3
+      }
+     },
+     "switched_to_static": 79
+    },
+    "12": {
+     "n": 981,
+     "mean": 0.5973,
+     "median": 0,
+     "max": 17,
+     "loss_rate": {
+      "7": 0.025484,
+      "8": 0.023445,
+      "9": 0.020387,
+      "11": 0.015291,
+      "12": 0.013252
+     },
+     "known_in_A": {
+      "n": 945,
+      "mean": 0.272,
+      "median": 0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 36,
+      "mean": 9.1389,
+      "median": 9.0,
+      "max": 17,
+      "loss_rate": {
+       "7": 0.694444,
+       "8": 0.638889,
+       "9": 0.555556,
+       "11": 0.416667,
+       "12": 0.361111
+      }
+     },
+     "switched_to_static": 36
+    },
+    "13": {
+     "n": 647,
+     "mean": 0.592,
+     "median": 0,
+     "max": 16,
+     "loss_rate": {
+      "7": 0.034003,
+      "8": 0.030912,
+      "9": 0.023184,
+      "11": 0.017002,
+      "12": 0.01391
+     },
+     "known_in_A": {
+      "n": 620,
+      "mean": 0.2,
+      "median": 0.0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 27,
+      "mean": 9.5926,
+      "median": 10,
+      "max": 16,
+      "loss_rate": {
+       "7": 0.814815,
+       "8": 0.740741,
+       "9": 0.555556,
+       "11": 0.407407,
+       "12": 0.333333
+      }
+     },
+     "switched_to_static": 27
+    },
+    "14": {
+     "n": 392,
+     "mean": 0.4439,
+     "median": 0.0,
+     "max": 13,
+     "loss_rate": {
+      "7": 0.020408,
+      "8": 0.020408,
+      "9": 0.020408,
+      "11": 0.017857,
+      "12": 0.015306
+     },
+     "known_in_A": {
+      "n": 378,
+      "mean": 0.1402,
+      "median": 0.0,
+      "max": 2,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 14,
+      "mean": 8.6429,
+      "median": 10.0,
+      "max": 13,
+      "loss_rate": {
+       "7": 0.571429,
+       "8": 0.571429,
+       "9": 0.571429,
+       "11": 0.5,
+       "12": 0.428571
+      }
+     },
+     "switched_to_static": 14
+    },
+    "15": {
+     "n": 203,
+     "mean": 0.4089,
+     "median": 0,
+     "max": 10,
+     "loss_rate": {
+      "7": 0.029557,
+      "8": 0.029557,
+      "9": 0.019704,
+      "11": 0.0,
+      "12": 0.0
+     },
+     "known_in_A": {
+      "n": 195,
+      "mean": 0.0923,
+      "median": 0,
+      "max": 1,
+      "loss_rate": {
+       "7": 0.0,
+       "8": 0.0,
+       "9": 0.0,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "unknown_in_A": {
+      "n": 8,
+      "mean": 8.125,
+      "median": 8.5,
+      "max": 10,
+      "loss_rate": {
+       "7": 0.75,
+       "8": 0.75,
+       "9": 0.5,
+       "11": 0.0,
+       "12": 0.0
+      }
+     },
+     "switched_to_static": 8
+    }
+   },
+   "hardest": [
+    {
+     "word": "ex",
+     "errors": 22,
+     "in_A": false
+    },
+    {
+     "word": "kiwi",
+     "errors": 22,
+     "in_A": false
+    },
+    {
+     "word": "jojo",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "ottawa",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "quebec",
+     "errors": 21,
+     "in_A": false
+    },
+    {
+     "word": "aqualung",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "erwin",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "jaffa",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "jana",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "java/jáva",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "míč",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "priwin",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "rwanda",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "twitter",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "unix",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "urquhart",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "wales",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "wettin",
+     "errors": 20,
+     "in_A": false
+    },
+    {
+     "word": "agfa",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "algol",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "amiga",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "cluj",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "dyje",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "děj",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "eiger",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "ghana",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "grada",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "haag",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "hnůj",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "hollywood",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "jamajka",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "jena",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "jessie",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "job",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "koleje",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "linux",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "líc",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "niger",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "olga",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "oxford",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "rwanďanka",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "ráj",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "sloj",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "texas",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "tuzex",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "yang",
+     "errors": 19,
+     "in_A": false
+    },
+    {
+     "word": "agatha",
+     "errors": 18,
+     "in_A": false
+    },
+    {
+     "word": "aljaška",
+     "errors": 18,
+     "in_A": false
+    },
+    {
+     "word": "alpy",
+     "errors": 18,
+     "in_A": false
+    },
+    {
+     "word": "anthrax",
+     "errors": 18,
+     "in_A": false
+    }
+   ],
+   "hardest_unknown": [
+    {
+     "word": "ex",
+     "errors": 22
+    },
+    {
+     "word": "kiwi",
+     "errors": 22
+    },
+    {
+     "word": "jojo",
+     "errors": 21
+    },
+    {
+     "word": "ottawa",
+     "errors": 21
+    },
+    {
+     "word": "quebec",
+     "errors": 21
+    },
+    {
+     "word": "aqualung",
+     "errors": 20
+    },
+    {
+     "word": "erwin",
+     "errors": 20
+    },
+    {
+     "word": "jaffa",
+     "errors": 20
+    },
+    {
+     "word": "jana",
+     "errors": 20
+    },
+    {
+     "word": "java/jáva",
+     "errors": 20
+    },
+    {
+     "word": "míč",
+     "errors": 20
+    },
+    {
+     "word": "priwin",
+     "errors": 20
+    },
+    {
+     "word": "rwanda",
+     "errors": 20
+    },
+    {
+     "word": "twitter",
+     "errors": 20
+    },
+    {
+     "word": "unix",
+     "errors": 20
+    },
+    {
+     "word": "urquhart",
+     "errors": 20
+    },
+    {
+     "word": "wales",
+     "errors": 20
+    },
+    {
+     "word": "wettin",
+     "errors": 20
+    },
+    {
+     "word": "agfa",
+     "errors": 19
+    },
+    {
+     "word": "algol",
+     "errors": 19
+    },
+    {
+     "word": "amiga",
+     "errors": 19
+    },
+    {
+     "word": "cluj",
+     "errors": 19
+    },
+    {
+     "word": "dyje",
+     "errors": 19
+    },
+    {
+     "word": "děj",
+     "errors": 19
+    },
+    {
+     "word": "eiger",
+     "errors": 19
+    },
+    {
+     "word": "ghana",
+     "errors": 19
+    },
+    {
+     "word": "grada",
+     "errors": 19
+    },
+    {
+     "word": "haag",
+     "errors": 19
+    },
+    {
+     "word": "hnůj",
+     "errors": 19
+    },
+    {
+     "word": "hollywood",
+     "errors": 19
+    },
+    {
+     "word": "jamajka",
+     "errors": 19
+    },
+    {
+     "word": "jena",
+     "errors": 19
+    },
+    {
+     "word": "jessie",
+     "errors": 19
+    },
+    {
+     "word": "job",
+     "errors": 19
+    },
+    {
+     "word": "koleje",
+     "errors": 19
+    },
+    {
+     "word": "linux",
+     "errors": 19
+    },
+    {
+     "word": "líc",
+     "errors": 19
+    },
+    {
+     "word": "niger",
+     "errors": 19
+    },
+    {
+     "word": "olga",
+     "errors": 19
+    },
+    {
+     "word": "oxford",
+     "errors": 19
+    },
+    {
+     "word": "rwanďanka",
+     "errors": 19
+    },
+    {
+     "word": "ráj",
+     "errors": 19
+    },
+    {
+     "word": "sloj",
+     "errors": 19
+    },
+    {
+     "word": "texas",
+     "errors": 19
+    },
+    {
+     "word": "tuzex",
+     "errors": 19
+    },
+    {
+     "word": "yang",
+     "errors": 19
+    },
+    {
+     "word": "agatha",
+     "errors": 18
+    },
+    {
+     "word": "aljaška",
+     "errors": 18
+    },
+    {
+     "word": "alpy",
+     "errors": 18
+    },
+    {
+     "word": "anthrax",
+     "errors": 18
+    }
+   ],
+   "A": "hunspell_nouns",
+   "B": "hrubos_nouns",
+   "rules": "diakritika=merged,ch=two",
+   "fallback": "pattern",
+   "runtime_s": 51.79
+  }
+ ]
+}

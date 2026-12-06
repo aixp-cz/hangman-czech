@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Šibenice – plná hra</title>
+<meta name="description" content="Hra šibenice proti počítači, který hádá nejčastější písmeno ze svého slovníku. Zkuste ho přechytračit.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#hra">Přeskočit na hru</a>
+<header class="topbar"><a href="https://aixp.cz">Domů</a><span>Claude Fable 5.2, 6. 12. 2026</span><a href="index.html">Popis experimentu</a></header>
+<header class="wrap">
+  <h1>Šibenice: které české slovo stroj neuhodne?</h1>
+  <p class="lead">Stroj hraje šibenici podle jednoduché strategie: vždy tipne písmeno, které je obsaženo v nejvíce slovech, jež ještě připadají v úvahu. Můžete si myslet slovo a sledovat, jak se k němu dobírá, nebo hádat slovo, které vybral on.</p>
+</header>
+
+<main class="wrap" id="hra">
+  <section class="panel" aria-labelledby="h-pravidla">
+    <h2 id="h-pravidla">Pravidla a slovník</h2>
+    <div class="settings">
+      <div class="field">
+        <label for="list-select">Slovník stroje</label>
+        <select id="list-select"><option>Načítám…</option></select>
+      </div>
+      <fieldset class="field">
+        <legend>Diakritika</legend>
+        <label class="opt"><input type="radio" name="diak" value="sep" checked> zvlášť (á není a)</label>
+        <label class="opt"><input type="radio" name="diak" value="merged"> sloučená (tip R odkryje i Ř)</label>
+      </fieldset>
+      <fieldset class="field">
+        <legend>Písmeno CH</legend>
+        <label class="opt"><input type="radio" name="ch" value="two" checked> dvě písmena (C, H)</label>
+        <label class="opt"><input type="radio" name="ch" value="one"> jedno písmeno (jedno políčko)</label>
+      </fieldset>
+      <div class="field">
+        <label for="limit-select">Povolené chyby</label>
+        <select id="limit-select">
+          <option value="7">7</option>
+          <option value="8" selected>8</option>
+          <option value="9">9</option>
+          <option value="11">11</option>
+          <option value="12">12</option>
+        </select>
+      </div>
+    </div>
+    <p class="note" id="list-info" aria-live="polite"></p>
+    <p class="note">Změna pravidel nebo slovníku ukončí rozehranou hru.</p>
+  </section>
+
+  <div class="tabs" role="tablist" aria-label="Režim hry">
+    <button type="button" role="tab" id="tab-1" aria-controls="mode-1" aria-selected="true">Stroj hádá vaše slovo</button>
+    <button type="button" role="tab" id="tab-2" aria-controls="mode-2" aria-selected="false" tabindex="-1">Vy hádáte slovo stroje</button>
+  </div>
+
+  <!-- Režim 1 -->
+  <section class="panel" id="mode-1" role="tabpanel" aria-labelledby="tab-1">
+    <h2>Stroj hádá vaše slovo</h2>
+    <form id="m1-form" autocomplete="off">
+      <p>Vymyslete si české slovo a napište ho do pole. Zůstane skryté: stroj dostává jen jeho délku a odpovědi „je tam / není tam“ na své tipy.</p>
+      <div class="row">
+        <label for="m1-word">Vaše slovo</label>
+        <input id="m1-word" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="28" required>
+        <label class="opt inline"><input type="checkbox" id="m1-show"> zobrazit</label>
+        <button type="submit" class="primary">Spustit hru</button>
+      </div>
+      <p class="error" id="m1-err" role="alert" hidden></p>
+    </form>
+
+    <div id="m1-game" hidden>
+      <div class="game">
+        <div class="figure"><svg id="m1-svg" viewBox="0 0 200 240" role="img" aria-label="Šibenice"></svg></div>
+        <div class="board">
+          <div class="pattern" id="m1-pattern" aria-label="Odkryté písmeno stroje"></div>
+          <p class="counter" id="m1-counter"></p>
+          <p class="used" id="m1-used"></p>
+          <div class="actions">
+            <button type="button" class="primary" id="m1-next">Další tip</button>
+            <button type="button" id="m1-finish">Dohrát</button>
+            <button type="button" id="m1-new">Nová hra</button>
+          </div>
+        </div>
+      </div>
+      <p class="status" id="m1-status" aria-live="polite"></p>
+      <p class="result" id="m1-result" hidden></p>
+      <ol class="log" id="m1-log" aria-label="Průběh hry"></ol>
+    </div>
+  </section>
+
+  <!-- Režim 2 -->
+  <section class="panel" id="mode-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+    <h2>Vy hádáte slovo stroje</h2>
+    <div class="settings compact">
+      <div class="field">
+        <label for="m2-len">Délka slova</label>
+        <select id="m2-len"></select>
+      </div>
+      <fieldset class="field">
+        <legend>Obtížnost</legend>
+        <label class="opt"><input type="radio" name="diff" value="random" checked> náhodné slovo</label>
+        <label class="opt"><input type="radio" name="diff" value="hard"> těžké slovo (stroj by se na něm nejvíc spletl)</label>
+      </fieldset>
+      <div class="field"><button type="button" class="primary" id="m2-new">Nové slovo</button></div>
+    </div>
+    <p class="note" id="m2-busy" aria-live="polite"></p>
+
+    <div id="m2-game" hidden>
+      <div class="game">
+        <div class="figure"><svg id="m2-svg" viewBox="0 0 200 240" role="img" aria-label="Šibenice"></svg></div>
+        <div class="board">
+          <div class="pattern" id="m2-pattern"></div>
+          <p class="counter" id="m2-counter"></p>
+        </div>
+      </div>
+      <div class="keyboard" id="m2-keys" role="group" aria-label="Klávesnice písmen"></div>
+      <p class="status" id="m2-status" aria-live="polite"></p>
+      <p class="result" id="m2-result" hidden></p>
+    </div>
+  </section>
+
+  <!-- Sem doplníte výsledky experimentu (data/results.json) -->
+  <section class="panel" id="vysledky" aria-labelledby="h-vysledky">
+    <h2 id="h-vysledky">Výsledky</h2>
+    <p>Počítač odehrál šibenici proti každému slovu ze slovníku. Hadač vždy zkusí písmeno, které je v nejvíce slovech, jež ještě připadají v úvahu. Počítali jsme, kolik chyb udělá, než slovo odkryje.</p>
+
+    <h3>Krátké slovo je těžší než dlouhé</h3>
+    <div class="scroll" role="region" aria-label="Tabulka, lze posouvat do stran" tabindex="0"><table>
+      <caption>Běžná slova, diakritika zvlášť, CH jako dvě písmena</caption>
+      <thead><tr><th scope="col">Délka</th><th scope="col">Slov</th><th scope="col">Průměr chyb</th><th scope="col">Prohra při 8 chybách</th><th scope="col">Nejtěžší slova</th></tr></thead>
+      <tbody>
+        <tr><td>3</td><td>203</td><td>5,65</td><td>28,1 %</td><td>mys (14), býk (13), běh, fén, mág (12)</td></tr>
+        <tr><td>4</td><td>539</td><td>4,17</td><td>8,0 %</td><td>číča (12), mříž, sova (11)</td></tr>
+        <tr><td>5</td><td>902</td><td>3,27</td><td>1,6 %</td><td>tříšť (10), citát, hřích (9)</td></tr>
+        <tr><td>6</td><td>871</td><td>2,40</td><td>0,2 %</td><td>nárůst, přítěž (8)</td></tr>
+        <tr><td>7</td><td>766</td><td>1,72</td><td>0 %</td><td>námluvy, výsměch (6)</td></tr>
+        <tr><td>8</td><td>506</td><td>1,26</td><td>0 %</td><td>sídliště, tvářička (5)</td></tr>
+        <tr><td>10</td><td>166</td><td>0,61</td><td>0 %</td><td>chloroform, vzducholoď (4)</td></tr>
+      </tbody>
+    </table></div>
+    <p>Dlouhé slovo se prozradí samo: každé uhodnuté písmeno vyřadí většinu slovníku. U třípísmenného slova zbývá i po dvou zásazích spousta možností. „Sova“ je těžká ne kvůli vzácným písmenům, ale kvůli sousedům: vzoru _o_a odpovídá v běžných slovech 16 slov včetně sovy – voda, doba, noha, hora, nora, bota, rosa, koza, kosa…</p>
+
+    <h3>Proč zrovna věž</h3>
+    <p>Ve velkém slovníku (31 032 slov) je nejtěžší „věž“: 17 chyb. Hadač postupně zkusí r, l, k, s, d, e, t, n, p, m, b, h, f, z, í, a, i – všechno vedle – a teprve potom v, ě, ž. Za ní: řiť (16), gag, říš (15), jóga, zvěř, zář, číš (14).</p>
+
+    <h3>Kterým písmenem začít</h3>
+    <p>U slov od čtyř písmen výš je nejlepší první tip „a“. U třípísmenných je to „o“ (běžná slova), ve velkém slovníku dokonce „r“.</p>
+
+    <h3>Háčky a čárky</h3>
+    <div class="scroll" role="region" aria-label="Tabulka, lze posouvat do stran" tabindex="0"><table>
+      <caption>Běžná slova</caption>
+      <thead><tr><th scope="col">Pravidla</th><th scope="col">Průměr chyb</th><th scope="col">Prohra při 8 chybách</th></tr></thead>
+      <tbody>
+        <tr><td>diakritika zvlášť, CH dvě písmena</td><td>2,46</td><td>2,7 %</td></tr>
+        <tr><td>diakritika zvlášť, CH jedno písmeno</td><td>2,51</td><td>3,1 %</td></tr>
+        <tr><td>diakritika sloučená, CH dvě písmena</td><td>2,08</td><td>0,9 %</td></tr>
+        <tr><td>diakritika sloučená, CH jedno písmeno</td><td>2,11</td><td>1,2 %</td></tr>
+      </tbody>
+    </table></div>
+    <p>Když tip „e“ odkryje i „ě“ a „é“, přijde zadavatel o své nejlepší zbraně. CH jako jedno písmeno na průměru skoro nic nemění, ale mění žebříček: ve velkém slovníku pak vede „býk“ a mezi čtyřpísmennými „něha“ a „chyba“.</p>
+
+    <h3>Kolik čar má mít šibenice</h3>
+    <div class="scroll" role="region" aria-label="Tabulka, lze posouvat do stran" tabindex="0"><table>
+      <caption>Podíl slov, která hadač neuhodne (běžná slova, diakritika zvlášť)</caption>
+      <thead><tr><th scope="col">Limit chyb</th><th scope="col">Třípísmenná</th><th scope="col">Čtyřpísmenná</th><th scope="col">Pětipísmenná</th></tr></thead>
+      <tbody>
+        <tr><td>7</td><td>37,4 %</td><td>15,0 %</td><td>5,1 %</td></tr>
+        <tr><td>8</td><td>28,1 %</td><td>8,0 %</td><td>1,6 %</td></tr>
+        <tr><td>9</td><td>19,2 %</td><td>3,7 %</td><td>0,7 %</td></tr>
+        <tr><td>11</td><td>7,4 %</td><td>0,6 %</td><td>0 %</td></tr>
+        <tr><td>12</td><td>4,4 %</td><td>0,2 %</td><td>0 %</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Větší slovník stroji škodí</h3>
+    <p>Stroj, který zná jen běžná slova, na nich udělá průměrně 2,46 chyby. Stroj s velkým slovníkem udělá na stejných slovech 3,25 chyby a při limitu osmi chyb prohraje dvakrát častěji (5,7 % proti 2,7 %). Musí totiž počítat i se slovy, která by člověk nikdy nezadal. Platí to i obráceně: slovo, které stroj ve slovníku nemá, je pro něj skoro jistá prohra – v našem měření 87 % při osmi chybách.</p>
+    <p class="note">Zkusili jsme i hadače, který u neznámého slova dál využívá odkryté pozice. Nepomohlo to: 86 % proher místo 87 %. Stroj bez slovníku musí projít abecedu až k nejvzácnějšímu písmenu slova. Člověk, který zná jazyk a ne jen seznam slov, by dopadl lépe; to jsme neměřili.</p>
+  </section>
+
+  <section class="panel" id="jak-to-funguje" aria-labelledby="h-jak">
+    <h2 id="h-jak">Jak to funguje</h2>
+    <p><strong>Zdroje slov.</strong> Základem je český slovník pro kontrolu pravopisu z LibreOffice (Hunspell), z něj jsme vzali podstatná jména. „Běžná slova“ jsou ta, která jsou zároveň mezi 50 000 nejčastějšími tvary ve filmových titulcích OpenSubtitles 2018 (seznam hermitdave/FrequencyWords). „Velký slovník“ je celý výběr podstatných jmen.</p>
+    <p><strong>Metoda.</strong> Hadač zná jen slovník, délku slova a to, co už se odkrylo. Z kandidátů, kteří odpovídají dosavadnímu vzoru, vybere písmeno obsažené v nejvíce z nich; při shodě rozhoduje kód znaku (a až z, potom á, č a další). Vychází z anglického rozboru <a href="https://blog.wolfram.com/2010/08/13/25-best-hangman-words/" rel="noopener">25 Best Hangman Words</a> (blog Wolfram, 2010).</p>
+    <p><strong>Omezení.</strong> Filtr podstatných jmen je hrubý a některá běžná slova, například „den“ nebo „práce“, ve slovníku chybějí. Četnosti pocházejí z filmových titulků, ne z běžné češtiny. Hadač je hladový, ne dokonalý: zkoušeli jsme i hadače, který hlídá nejhorší případ. Maximum stáhl ze 17 na 14 chyb, průměr nezlepšil.</p>
+  </section>
+</main>
+
+<footer class="wrap"><p class="note">Stránka běží celá ve vašem prohlížeči, nic neodesílá ani nesleduje.</p></footer>
+
+<script src="engine.js"></script>
+<script src="app.js"></script>
+<script data-goatcounter="https://aixp.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

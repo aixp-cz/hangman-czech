@@ -1,0 +1,16 @@
+ABOUT_ME.*
+KICKOFF.md
+KICKOFF2.md
+setup.sh
+setup.ps1
+# stažené zdroje a Hrubošův seznam (EULA zakazuje distribuci) do repozitáře nepatří
+data/raw/
+data/hrubos_nouns.txt
+src/_dev/
+__pycache__/
+.playwright-mcp/
+# průnik obsahuje i slova převzatá jen z Hrubošova seznamu
+data/common_nouns.tsv
+# konfigurace místních nástrojů
+.impeccable/
+node_modules/
